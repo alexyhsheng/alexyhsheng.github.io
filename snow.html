@@ -44,6 +44,13 @@
       overflow-wrap: anywhere;
       padding-right: 0.35em;
     }
+    @media (max-width: 650px) {
+      .essay .essay-figure img,
+      .essay .image-grid.cols-2 img,
+      .essay .image-grid.cols-3 img {
+        width: 100%;
+      }
+    }
     @media (max-width: 600px) {
       .essay .parallel-poem { font-size: 0.78em; }
       .essay .route-map img { width: min(90%, 460px); }
@@ -57,7 +64,8 @@
 
   <hr>
 
-  <main class="essay"><div class="epigraph">
+  <main class="essay align-justify">
+  <div class="epigraph">
         <p class="epigraph-text">The past is never dead. It’s not even past.</p>
         <p class="epigraph-source">— William Faulkner, <i>Requiem for a Nun</i></p>
         </div>
@@ -392,8 +400,8 @@
         </p>
 
         <figure class="essay-figure">
-        <img src="snow_pics/woods.jpeg" alt="Guess: is this the Shubert or Schumann?">
-        <figcaption>Guess: is this the Shubert or Schumann?</figcaption>
+        <img src="snow_pics/woods.jpeg" alt="Guess: is this the Schubert or Schumann?">
+        <figcaption>Guess: is this the Schubert or Schumann?</figcaption>
         </figure>
 
         <p>
@@ -498,7 +506,7 @@
         <footer class="footnotes">
             <ol>
                 <li id="fn:1">
-                    My own translation
+                    My own translation.
                     <a href="#fnref:1" class="reversefootnote">↩</a>
                 </li>
                 <li id="fn:2">
@@ -506,11 +514,11 @@
                     <a href="#fnref:2" class="reversefootnote">↩</a>
                 </li>
                 <li id="fn:3">
-                    Yasunari Kawabata, <i>The Sound of the Mountain</i>, trans. Edward G. Seidensticker (New York: Vintage International, 1996)
+                    Yasunari Kawabata, <i>The Sound of the Mountain</i>, trans. Edward G. Seidensticker (New York: Vintage International, 1996).
                     <a href="#fnref:3" class="reversefootnote">↩</a>
                 </li>
                 <li id="fn:4">
-                    W. G. Sebald, <i>The Rings of Saturn</i>, trans. Michael Hulse (London: Vintage Classics, 2002)
+                    W. G. Sebald, <i>The Rings of Saturn</i>, trans. Michael Hulse (London: Vintage Classics, 2002).
                     <a href="#fnref:4" class="reversefootnote">↩</a>
                 </li>
             </ol>
@@ -519,5 +527,7 @@
 
   <hr>
   <p><a href="writings.html">Back to writings</a></p>
+  <script src="reader-controls.js" defer></script>
+  <script src="bg-experiment.js" defer></script>
 </body>
 </html>
