@@ -1,48 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>A Lycian Fire - Alex Sheng</title>
-  <link rel="stylesheet" href="essay.css">
-  <!-- Uniform photos: one image per row, identical 3:2 display frames. -->
   <style>
-    .essay .image-grid.cols-2,
-    .essay .image-grid.cols-3 {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 1.5em;
+    body {
+      background-color: #f9f9f9;
+      max-width: 1180px;
+      margin: 24px auto 64px;
+      padding: 0 6%;
     }
 
-    /* Apply the same dimensions to ALL images, single and grouped. */
-    .essay .essay-figure img,
-    .essay .image-grid.cols-2 img,
-    .essay .image-grid.cols-3 img {
-      display: block;
-      width: 90%;
-      max-width: 100%;
-      height: auto;
-      aspect-ratio: 3/2;
+    .row::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    .col1 {
+      width: 61.8%;
+      float: right;
+    }
+
+    .col2 {
+      width: 38.2%;
+      float: left;
+    }
+
+    .row + .row {
+      margin-top: 1em;
+    }
+
+    .row > .col1 > :first-child {
+      margin-top: 0;
+    }
+
+    .row > .col1 > :last-child {
+      margin-bottom: 0;
+    }
+
+    .col2 figure {
+      margin: 0 0 1.5em 0;
+    }
+
+    .col2 figure:first-child {
+      margin-top: 0.25em;
+    }
+
+    .col2 img {
+      width: 93%;
+      aspect-ratio: 3 / 2;
       object-fit: cover;
-      margin: 0 auto;
+      display: block;
     }
 
-    @media (max-width: 650px) {
-      .essay .essay-figure img,
-      .essay .image-grid.cols-2 img,
-      .essay .image-grid.cols-3 img {
-        width: 100%;
-      }
+    .col2 figcaption {
+      width: 93%;
+      margin-top: 0.35em;
+      font-size: 0.85em;
+      color: #666;
+      font-style: italic;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .col1 h2 {
+      margin-top: 3.6em;
+      margin-bottom: 1em;
+    }
+
+    .col1 .epigraph-divider + h2 {
+      margin-top: 0;
+    }
+
+    .epigraph {
+      margin-bottom: 1em;
+    }
+
+    .epigraph-source {
+      text-align: right;
+    }
+
+    .epigraph-divider {
+      text-align: center;
+      margin: 1.5em 0;
+    }
+
+    .scene-break {
+      text-align: center;
+      margin: 1.6em 0;
+    }
+
+    .quote-translation {
+      display: block;
+      font-size: 0.92em;
+      color: #555;
+    }
+
+    .footnotes {
+      font-size: 0.85em;
+    }
+
+    .footnotes ol {
+      padding-left: 1.5em;
+    }
+
+    body {
+      font-family: "Baskerville", "Libre Baskerville", "Songti SC", "STSong", Georgia, serif;
+      font-size: 18px;
+      line-height: 1.58;
+    }
+
+    .col1 p:not(.subsection-heading):not(.harmonic-progression):not(.epigraph-source):not(.scene-break),
+    .col1 blockquote,
+    .col1 .footnotes li {
+      text-align: justify;
+      hyphens: auto;
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>A Lycian Fire</h1>
-  </header>
+  <h1>A Lycian Fire</h1>
 
-  <hr>
-
-  <main class="essay align-justify">
+  <div class="row">
+    <div class="col1">
 <div class="epigraph">
         <p class="epigraph-text">For now we see through a glass, darkly; but then face to face.</p>
         <p class="epigraph-source">— 1 Corinthians 13:12</p>
@@ -51,7 +134,14 @@
         <div class="epigraph-divider">&mdash;</div>        
 
         <h2>Chapter 1: The Eternal Fire</h2>
+    </div>
 
+    <div class="col2">
+      <p><a href="writings.html">Back to writings</a></p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
         <p>
         I saw a flame on a Lycian slope.
         </p>
@@ -60,10 +150,7 @@
         It rose directly out of the stone, sustained by no hearth, no wood, no visible fuel, clinging to the grey-white rock where it burned with a slight, trembling agitation in the wind, emitting a low, puffing sound as though some buried language were leaking from the earth’s interior. We are accustomed, of course, to fire at night, for the dark restores to it a center, a theatricality, its ancient dual force of illumination and terror. But here, at noon, under the flat violence of the sun, the fire was deprived of its dignity as a source of light; it became pale, almost weightless, resembling nothing so much as a small, unhealed wound upon the surface of the mountain.
         </p>
 
-        <figure class="essay-figure">
-        <img src="fire_pics/fire.jpeg" alt="The eternal fire of Chimaera burning on white rock">
-        <figcaption>The eternal fire on the slopes of Chimaera at noon.</figcaption>
-        </figure>
+        
 
         <p>
         This was Mount Chimaera, known in Turkish as <i>Yanartaş</i>: the burning stone.
@@ -93,9 +180,7 @@
         The curved wall of the apse was so low that I had to crouch and crawl to wedge my body into the small patch of shadow it cast. Inside, the frescoes had nearly vanished into the plaster; one could make out only the vague, ghostly perimeter of a red disk, and a few darkened traces of green and yellow patterning. The image was too broken to be recognized, but perhaps this was a mercy. A complete image possesses a tyrannical narrative, but a broken color no longer commands you how to think; it simply exists.
         </p>
 
-        <div class="image-grid cols-2">
-        <figure><img src="fire_pics/chimaera1.jpeg" alt="The barely legible frescoes"><figcaption>The barely legible frescoes</figcaption></figure>
-        </div>
+        
 
         <p>
         Sitting there, I was reminded of the damaged frescoes I had seen a year ago in the church of San Pietro in Tuscania, Italy, where the faces of saints, their halos, and the heavy folds of their robes had long ceased to be legible, leaving nothing but patches of blue and ochre paints clinging desperately to the walls.
@@ -278,15 +363,22 @@
         <p>
         That sound stayed with me. A small violence. 
         </p>
+    </div>
 
-        <p>
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="fire_pics/fire.jpeg" alt="The eternal fire of Chimaera burning on white rock">
+        <figcaption>The eternal fire on the slopes of Chimaera at noon.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
+<p>
         The hotel was by the sea. In the room, I drew back the curtain, and the sea entered all at once. Below the window lay the pool, the deck, the umbrellas, the large trees, the white surfaces, and an artificial calmness. Beyond them the real sea continued outward, passing through gradations of blue until it met the mountains in a pale distance. The weeds, yellow walls, and empty storefronts from the bus ride were pushed behind the brightness.
         </p>
 
-        <figure class="essay-figure">
-        <img src="fire_pics/hotel.jpeg" alt="Outside the hotel window">
-        <figcaption>Outside the hotel window</figcaption>
-        </figure>
+        
 
         <p>
         Later I went down to the sea.
@@ -331,7 +423,17 @@
         <p>
         The blue of the day was like an overexposed photograph, too bright, too clean, offering no shadow or dark recess where the eye might pause. It took away my privilege to be concealed—one could not hide behind a glare so total.
         </p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="fire_pics/hotel.jpeg" alt="Outside the hotel window">
+        <figcaption>Outside the hotel window</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
         <p>
         It was the same pure blue sky that I had known during my breakdown in Chicago. There, whenever I look up into a cloudless noon, a violent sense of unreality would strike me like a physical blow. Why does the purity of a thing contain such unquestionable violence? Why does it cut so deeply?
         </p>
@@ -344,15 +446,20 @@
         The blue kept unfolding outward. Cruel, cruel blue.
         </p>
 
-        <figure class="essay-figure">
-        <img src="fire_pics/me.jpg" alt="At Marina">
-        <figcaption>At Marina</figcaption>
-        </figure>
-
-        <p>
+<p>
         That day we took a boat out from the port of Marina. As we cleared the harbor, the shore slowly receded: white houses, palms, yachts, restaurant signs, and buildings along the cliffs were pushed back into distance. 
         </p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="fire_pics/me.jpg" alt="At Marina">
+        <figcaption>At Marina</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
         <p>
         Beneath us, the surface of the sea took on a heavy, silken texture, losing all its casual transparency under the sun. It became <i>étale</i>—a vast, suspended sheet of molten blue. The wind did not blow so much as scrape this surface, carving it into fine, diamond-shaped folds that turned over one another like fish scales, striking out a cold glitter against the deep blue ground.
         </p>
@@ -361,12 +468,7 @@
         Far out, the sea kept its ink-like darkness, but on each crest bitten by the sun, the color was forcibly bleached into a pale, fluorescent teal. There was no gentle transition in between; the boundary between brightness and darkness was drawn as thin as a razor's edge. When the side of the boat cut through the water, a sudden frenzy of white foam surged up—the only fracture in that perfect blue—boiling into a thousand ragged bubbles that sparkled, dissolved, and were instantly reabsorbed into the dominant, unblinking rhythm of the tide.
         </p>
 
-        <figure class="essay-figure">
-        <img src="fire_pics/sea.jpeg" alt="sea">
-        <figcaption>The sea surface shot from the boat.</figcaption>
-        </figure>
-
-        <p>
+<p>
         The sea reminded me of the Appalachian trails I had once walked; they both possess the terrifying infinity that refuses human interference. It spread in every direction, without center or intent. It was simply there, bearing the glare, the wind, and the passage of boats. It has witnessed the rise and ruin of ancient cities along the coasts, as well as generation after generation of people as they projected their fear and hope upon it. It had seen Lycian wooden boats; it now saw the cameras of modern tourists. Yet it held no conscious memory–it was merely a cold witness, utterly devoid of narrative desire. 
         </p>
 
@@ -386,10 +488,7 @@
         Toward dusk, the boat turned back toward the shore. The overexposed, brutal blue above us began to subside like a fever, giving way to a tired, grizzled twilight. Passengers leaned loosely against the railings. The warm yellow light strips beneath the roof of the cabin had already come on. In the distance, the Beydağları mountains—part of the Taurus range—turned slate in the night. During the day they were often blurred, as if strong light had erased their edges; at night, strangely, they regained their shape.
         </p>
 
-        <figure class="essay-figure">
-        <img src="fire_pics/marina.jpeg" alt="Marina at dusk">
-        <figcaption>Marina at dusk</figcaption>
-        </figure>
+        
 
         <p>
         At the hotel, the pool was another blue, and more troubling because it was artificial. In daylight it had the color of polished glass, almost fluorescent near the steps. At night it became deeper, colder, a chemical blue rising from underwater lights. It reminded me of the swimming pool in Kieślowski’s <i>Blue</i>—or perhaps I should say, <i>Bleu</i>, I like the French spelling of the word much more, <i>bleu</i>, it gives the sensation of something unfinished, perhaps it was the vowel, or it might have been my mouth, while blue closes up the mouth too quickly and confidently, which seems too certain and therefore boring. In that film, too, blue is not a color but a condition of mourning, a luminous monstrosity incapable of warmth and consolation.
@@ -473,9 +572,7 @@
         Another time, we were sitting near the Hıdırlık Tower, one of the oldest surviving monuments in the city of Antalya, whose lower story was erected at the turn of the second century AD. We were eating grilled fish at a restaurant, the outdoor tables practically clung to the cliff side. Below us lay the Mediterranean, its waves rising and falling against the black rocks with a muffled, continuous breathing. On our table, pan-fried sea bass and deep-fried turbot sat side by side on long white porcelain plates—one tender and clean, retaining the pure light flavor of the sea; the other cut into thick chunks with a golden, crispy crust.
         </p>
 
-        <div class="image-grid cols-3">
-        <figure><img src="fire_pics/fish3.jpeg" alt="Sea bream"><figcaption>Sea bream</figcaption></figure>
-        </div>
+        
 
         <p>
         Right beside us stood the ancient tower, its stones darkened, its interior overgrown with weeds. It wasn't grand; it had the dullness of something entirely hollowed out by time—a relic that had stopped explaining itself.
@@ -484,8 +581,18 @@
         <p>
         Just then, a kitten emerged from the tower, lightly. It didn’t look at the tower, and it didn’t look at our fish. It walked from the tall grass into the skirting and vanished. In that instant, the fish, the cliff, the tower, and the cat connected into a strange portrait: a dead empire, a plate of still-warm flesh, the deep blue sea underfoot, and a small animal completely free from historical burden. I felt a small stab of envy. We can only visit ruins; cats inhabit them.
         </p>
+    </div>
 
-        <p>
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="fire_pics/sea.jpeg" alt="sea">
+        <figcaption>The sea surface shot from the boat.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
+<p>
         Later in Alanya, across from the archeological museum, I sat in a café alone. The Turkish coffee tasted strongly of earth. A little girl sat beside me. She noticed the black bear keychain attached to my backpack and began to play with it. She did not ask for permission. She only looked into my eyes for a brief moment ambiguously—a gaze that held the exact indecipherability of a cat’s glance. She simply reached out, turning the bear around and back again as if inspecting a strange, small animal. <i>Well, then, alright</i>, I thought to myself, <i>this little bear belongs to her, for now</i>.
         </p>
 
@@ -493,10 +600,7 @@
         At that moment, I realized the little girl and the cats belonged to a secret alliance. Neither cared for the adult rules of ownership, boundaries, or politeness. They reach out, they pass through, they stay, they leave. No declarations, no annotations.
         </p>
 
-        <figure class="essay-figure">
-        <img src="fire_pics/coffee.jpeg" alt="coffee">
-        <figcaption>Turkish coffee</figcaption>
-        </figure>
+        
 
         <p>
         In the evening, the cats were still there. Under the table legs, in the grass of the old tower, near the holes in the seawall. They raised their tails, then lowered them. They walked directly through the middle of our sentences.
@@ -530,7 +634,7 @@
         It walks onto a sun-bleached stone, stops, and licks its paw.
         </p>
 
-        <h2>Chapter 4: Stones</h2>
+<h2>Chapter 4: Stones</h2>
 
         <p>
         Civilization remains, in the end, in the form of stones.
@@ -555,7 +659,17 @@
         <p>
         When we arrived, the midday sunlight was too strong, it was almost impossible to keep my eyes open. In the distance were mountains, silent at the end of the field of vision. The main street was still broad. One could imagine traffic there, crowds, voices, horses, and wheels beneath the colonnades. In the middle of the street there remained the trace of a water channel. On both sides stood column bases and broken shafts. Some columns were still upright; others had been reduced to stumps.
         </p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="fire_pics/coffee.jpeg" alt="coffee">
+        <figcaption>Turkish coffee</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
         <p>
         Stone pavement. Gate. Wall. Colonnade. The sun.
         </p>
@@ -584,10 +698,7 @@
         History is only an hallucination we conjured up when looking at stones.
         </p>
 
-        <div class="image-grid cols-3">
-        <figure><img src="fire_pics/perge1.jpeg" alt="Ancient theatre at Perge"><figcaption>Ancient theatre at Perge</figcaption></figure>
-        <figure><img src="fire_pics/perge2.jpeg" alt="Columns at Perge"><figcaption>Columns at Perge</figcaption></figure>
-        </div>
+        
         
         <p>
         Olympos was entirely different. If Perge was a city emptied by sun on an open plain, Olympos was a city slowly being swallowed back by mountain, stream, and vegetation.
@@ -617,9 +728,7 @@
         The stones of Olympos are not exposed like those of Perge. A wall emerges briefly from a thicket, then disappears behind vines. Residential quarters are divided by high walls into small compartments. Many of the walls have little holes in them, and some have more regular rectangular recesses, like niches. Someone once must have placed objects there—lamps, vessels, small idols, or merely the ordinary debris of daily life.
         </p>
 
-        <div class="image-grid cols-3">
-        <figure><img src="fire_pics/olympos.jpeg" alt="Olympos, where nature began to take over."><figcaption>Olympos, where nature began to take over.</figcaption></figure>
-        </div>
+        
 
         <p>
         Tree roots enter cracks in the wall. Pine needles fall on the stone pavement. Water continues to move along ancient stone channels. Bird calls, insects, wet soil—these have begun arranging the spaces once belonged to humans.
@@ -669,9 +778,7 @@
         Ruins usually compel imagination through absence. Aspendos seemed to have preserved a past sound for too long. The sound itself might have vanished, but the enormous organ prepared to receive it remained.
         </p>
 
-        <div class="image-grid cols-3">
-        <figure><img src="fire_pics/aspendos1.jpeg" alt="Theatre of Aspendos"><figcaption>Theatre of Aspendos</figcaption></figure>
-        </div>
+        
 
         <p>
         I thought of E. M. Forster’s <i>Maurice</i>, of Clive sitting in the theatre of Dionysus:
@@ -775,10 +882,7 @@
         It seems that people could not allow death to be merely death. There must be a roof. A façade. Garlands. Masks. Bulls’ heads. Medusa’s eyes. Even if the body has turned to ash, it must still be given a little dwelling, a container that can be sealed, moved, and decorated.
         </p>
 
-        <div class="image-grid cols-3">
-        <figure><img src="fire_pics/sarcaphogi1.jpeg" alt="Sarcophagi at the Side Museum"><figcaption>Sarcophagi at the Side Museum</figcaption></figure>
-        <figure><img src="fire_pics/sarcaphogi2.jpeg" alt="Sarcophagi at the Alanya Archaeological Museum"><figcaption>Sarcophagi at the Alanya Archaeological Museum</figcaption></figure>
-        </div>
+        
 
         <p>
         There were also tombstones and stelae.
@@ -865,8 +969,18 @@
         <p>
         It was exaggerated and outdated. But precisely because it was outdated, I did not dislike it. It carried the clumsiness of an era that had once seriously believed in the future—as if people truly thought that by making a building white, streamlined, glassy, and angular, they might enter a brighter, more advanced, and less dusty age.
         </p>
+    </div>
 
-        <p>
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="fire_pics/perge2.jpeg" alt="Columns at Perge">
+        <figcaption>Columns at Perge</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
+<p>
         Antalya’s Old Town has several high viewpoints overlooking the Marina. In order not to block the view, the railings are made of glass. One pane had already cracked, its cracks spreading densely like a spiderweb. The sunset, coming from behind, made each fracture glimmer with a cold, sharp light.
         </p>
 
@@ -878,10 +992,7 @@
         To the right was the sea. The evening threw a pink-purple light onto the water; as the wind passed over, the surface trembled into fine ripples. Those wavelets and the cracks in the glass strangely resembled each other. Both shattered a whole world into innumerable small fragments.
         </p>
 
-        <figure class="essay-figure">
-        <img src="fire_pics/glass.jpeg" alt="The shattered glass">
-        <figcaption>The shattered glass</figcaption>
-        </figure>
+        
 
         <p>
         I realized at that moment that I had never seen Antalya directly.
@@ -929,10 +1040,7 @@
         We had <i>Kelle Paça</i>—that is, sheep-head soup—at a local restaurant.
         </p>
 
-        <figure class="essay-figure">
-        <img src="fire_pics/paca.jpeg" alt="Paça soup">
-        <figcaption>Paça soup</figcaption>
-        </figure>
+        
         
         <p>
         The place was small and not very clean. There were many flies—one of the characteristics of small restaurants in Antalya. They circled around the table and the bowls in tight, neurotic orbits. I was always amazed by the locals’ ability to ignore these annoying bugs.
@@ -1075,11 +1183,19 @@
                 </li>
             </ol>
         </footer>
-  </main>
+    </div>
 
-  <hr>
-  <p><a href="writings.html">Back to writings</a></p>
-  <script src="reader-controls.js" defer></script>
-  <script src="bg-experiment.js" defer></script>
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="fire_pics/glass.jpeg" alt="The shattered glass">
+        <figcaption>The shattered glass</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
+      <p><a href="writings.html">Back to writings</a></p>
+    </div>
+  </div>
 </body>
 </html>

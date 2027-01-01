@@ -1,71 +1,143 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>And the Snow Falls - Alex Sheng</title>
-  <link rel="stylesheet" href="essay.css">
-  <!-- Same photograph layout as the finalized A Lycian Fire. -->
   <style>
-    .essay .image-grid.cols-2,
-    .essay .image-grid.cols-3 {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 1.5em;
+    body {
+      background-color: #f9f9f9;
+      max-width: 1180px;
+      margin: 24px auto 64px;
+      padding: 0 6%;
     }
 
-    /* Apply the same dimensions to ALL images, single and grouped. */
-    .essay .essay-figure img,
-    .essay .image-grid.cols-2 img,
-    .essay .image-grid.cols-3 img {
-      display: block;
-      width: 90%;
-      max-width: 100%;
-      height: auto;
-      aspect-ratio: 3/2;
+    .row::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    .col1 {
+      width: 61.8%;
+      float: right;
+    }
+
+    .col2 {
+      width: 38.2%;
+      float: left;
+    }
+
+    .row + .row {
+      margin-top: 1em;
+    }
+
+    .row > .col1 > :first-child {
+      margin-top: 0;
+    }
+
+    .row > .col1 > :last-child {
+      margin-bottom: 0;
+    }
+
+    .col2 figure {
+      margin: 0 0 1.5em 0;
+    }
+
+    .col2 figure:first-child {
+      margin-top: 0.25em;
+    }
+
+    .col2 img {
+      width: 93%;
+      aspect-ratio: 3 / 2;
       object-fit: cover;
-      margin: 0 auto;
-    }
-  
-
-    /* The trip map is portrait-oriented; show it completely without cropping. */
-    .essay .route-map img {
-      width: min(70%, 460px);
-      height: auto;
-      aspect-ratio: auto;
-      object-fit: contain;
+      display: block;
     }
 
-    /* Keep Hebbel's German and English columns readable on narrow screens. */
-    .essay .parallel-poem {
+    .col2 figcaption {
+      width: 93%;
+      margin-top: 0.35em;
+      font-size: 0.85em;
+      color: #666;
+      font-style: italic;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .col1 h2 {
+      margin-top: 3.6em;
+      margin-bottom: 1em;
+    }
+
+    .col1 .epigraph-divider + h2 {
+      margin-top: 0;
+    }
+
+    .epigraph {
+      margin-bottom: 1em;
+    }
+
+    .epigraph-source {
+      text-align: right;
+    }
+
+    .epigraph-divider {
+      text-align: center;
+      margin: 1.5em 0;
+    }
+
+    .scene-break {
+      text-align: center;
+      margin: 1.6em 0;
+    }
+
+    .quote-translation {
+      display: block;
+      font-size: 0.92em;
+      color: #555;
+    }
+
+    .footnotes {
+      font-size: 0.85em;
+    }
+
+    .footnotes ol {
+      padding-left: 1.5em;
+    }
+
+    .parallel-poem {
+      width: 100%;
       table-layout: fixed;
       font-size: 0.88em;
     }
-    .essay .parallel-poem td {
+
+    .parallel-poem td {
       overflow-wrap: anywhere;
       padding-right: 0.35em;
+      vertical-align: top;
     }
-    @media (max-width: 650px) {
-      .essay .essay-figure img,
-      .essay .image-grid.cols-2 img,
-      .essay .image-grid.cols-3 img {
-        width: 100%;
-      }
+    body {
+      font-family: "Baskerville", "Libre Baskerville", "Songti SC", "STSong", Georgia, serif;
+      font-size: 18px;
+      line-height: 1.58;
     }
-    @media (max-width: 600px) {
-      .essay .parallel-poem { font-size: 0.78em; }
-      .essay .route-map img { width: min(90%, 460px); }
+
+    .col1 p:not(.subsection-heading):not(.harmonic-progression):not(.epigraph-source):not(.scene-break),
+    .col1 blockquote,
+    .col1 .footnotes li {
+      text-align: justify;
+      hyphens: auto;
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>And the Snow Falls</h1>
-  </header>
+  <h1>And the Snow Falls</h1>
 
-  <hr>
-
-  <main class="essay align-justify">
-  <div class="epigraph">
+  <div class="row">
+    <div class="col1">
+<div class="epigraph">
         <p class="epigraph-text">The past is never dead. It’s not even past.</p>
         <p class="epigraph-source">— William Faulkner, <i>Requiem for a Nun</i></p>
         </div>
@@ -343,7 +415,14 @@
         </p>
 
         <div class="scene-break">&#10020;</div>
+    </div>
 
+    <div class="col2">
+      <p><a href="writings.html">Back to writings</a></p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
         <p>
         Our first hike was an eight-kilometer loop. At first, the trail climbed gently through a dense thicket of trees thin as skeletons. A quarter of the way in, the woods suddenly fell away, and the immense span of the New River Gorge Bridge stretched across from the opposite rim. Its steel was a dark, oxidized brown, almost black, standing utterly motionless in the early-winter air. When it was completed in 1977, it was the longest arch bridge in the world—a title that was held for over a quarter of a century before being surpassed by the Lupu Bridge in Shanghai<sup id="fnref:2"><a href="#fn:2">2</a></sup>. Suspended over the riverbed, the bridge felt less like a modern highway and more like a silent iron monument to the past.
         </p>
@@ -352,15 +431,20 @@
         From a distance, the bridge appeared somewhat delicate, but up close its immense weight became palpable. Its massive steel beams were driven deep into the stone, anchored into the mountain with a kind of unnatural force. Below it, the winter forest spilled down the gorge in muted layers—faded grays, pale browns, and patches of deep, dark pine all bleeding together—while the stark black line of the arch cut sharply through the foliage. It stood as a constant reminder of how human hands had once deployed colossal tools to overwrite the shape of this wilderness.
         </p>
 
-        <div class="image-grid cols-2">
-        <figure><img src="snow_pics/bridge.jpeg" alt="New River Gorge Bridge from closeup"><figcaption>New River Gorge Bridge from closeup</figcaption></figure>
-        <figure><img src="snow_pics/river.jpeg" alt="The New River from high above"><figcaption>The New River from high above</figcaption></figure>
-        </div>
-
-        <p>
+<p>
         We pressed onward, taking a connecting trail that climbed to a higher overlook. From that altitude, the New River appeared far below in the floor of the valley. Though called the New River, it is widely recognized as one of the oldest rivers in the world, older even than the Appalachians. From this height, the water lost its width, appearing as nothing more than a winding, gray-blue ribbon tightly bound by the forest. It looked deceptively placid. Yet, watching the current closely, one could see bursts of white foam quietly bloom in the bends, marking the distant traces of water fracturing against hidden boulders.
         </p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="snow_pics/bridge.jpeg" alt="New River Gorge Bridge from closeup">
+        <figcaption>New River Gorge Bridge from closeup</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
         <p>
         At that height, the only sound was a remote, indistinct roar. Having grown up in cities, I had almost never heard, in any true sense, a sound originating from a great distance. My piano teacher used to tell me that certain passages should be played as though approaching from far away—for instance, the opening of the first intermezzo in Brahms’s Op. 117. At the time, I always imagined this distance to be entirely fictive, a piece of musical imagery rather than a physical reality. Only while standing here did I realize that a sound from far away truly exists. It possesses a vast, inescapable haziness, and is completely directionless.
         </p>
@@ -390,7 +474,17 @@
         <p>
         The character of the trees shifted visibly between the first and second halves of the hike. In the first section, the trunks were slender and long, their branches extending outward with a light, searching posture. Their bark was pale, and in the early-winter air they possessed a clean, almost transparent brightness. Walking among them, these trees felt young. If they were music, they would be early Schubert: the second movement of D. 537, or the first of D. 664, where the melodies are thin, luminous, and unburdened.
         </p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="snow_pics/river.jpeg" alt="The New River from high above">
+        <figcaption>The New River from high above</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
         <p>
         Farther on, the atmosphere of the forest gradually grew heavy. The trunks became noticeably thicker, and the canopy of branches and leaves grew denser. Fallen limbs lay scattered across the floor, covered in a velvet layer of moss. Light was fractured into small, unstable fragments beneath the crowns, and even the air seemed to stagnate. Trees with darkened bark tangled together, maintaining a collective silence. Here, I thought of Schumann’s late works, of their dense, introverted textures, where the layered melodies seem to be going through a labyrinthine process of self-listening and self-communication.
         </p>
@@ -399,15 +493,20 @@
         The forest offered no message. It merely displayed, without expression, these two distinct forms of life—one stretching outward, the other gathering inward. We were only passersby, stepping from one breath into another.
         </p>
 
-        <figure class="essay-figure">
-        <img src="snow_pics/woods.jpeg" alt="Guess: is this the Schubert or Schumann?">
-        <figcaption>Guess: is this the Schubert or Schumann?</figcaption>
-        </figure>
-
-        <p>
+<p>
         After descending from the overlook, we followed the trail deeper into the valley along an old road that lead to the former Kaymoor mining district. For decades, miners had walked this path each day toward the darkness underground. Around 1920, when the mine was still prosperous, more than five hundred people lived along these slopes. There had been a theater, a tennis court, even a local baseball team. Then the mine closed in the 1960s, and the settlement began its slow disappearance. Machines rusted, houses collapsed, and the forest entered without haste. What had once been the daily route of labor and exhaustion had become a trail that visitors could complete in an afternoon, as though decades of work, danger, family, noise, and repetition had been pressed flat into a few miles of recreational walking.
         </p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="snow_pics/woods.jpeg" alt="Guess: is this the Schubert or Schumann?">
+        <figcaption>Guess: is this the Schubert or Schumann?</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
         <p>
         Yet nothing there felt entirely finished. Something has remained, though it no longer had a stable shape. It brought to mind the moment in Faulkner's <i>The Sound and the Fury</i> when Quentin is handed his grandfather’s watch:
         </p>
@@ -420,12 +519,7 @@
         Like that watch, the ruins at Kaymoor did not preserve time so much as expose the futility of trying to conquer it. Between the men who once climbed this road before dawn and the silence through which we now walked, there was no clear boundary.
         </p>
 
-        <figure class="essay-figure">
-        <img src="snow_pics/kaymoor.jpeg" alt="A safety board at the Kaymoor mining site">
-        <figcaption>A safety board at the Kaymoor mining site</figcaption>
-        </figure>
-
-        <p>
+<p>
         The farther down we went, the more completely the ruins dissolved into the natural landscape. Collapsed rooms were filled with ferns. Old tracks for mine carts had sunk into soil and rotting leaves. At the bottom of the gorge, I looked back at the long wooden staircase cutting almost vertically through the trees and thought of the coast of Dunwich in Sebald’s <i>The Rings of Saturn</i>, where the remains of a town vanish gradually into the sea:
         </p>
 
@@ -445,12 +539,7 @@
         It was not until evening that we reached Athens, the small city where Ohio University is located. Compared with Blacksburg, the buildings here had a distinctively more northern texture. Numerous red-brick houses stood out vividly in the chilly air; their color was deep but not heavy, carrying a little nostalgic warmth. The streets near campus were narrow, crowded with pedestrians, shops, and road signs. For dinner, we found a small but delicate Mediterranean restaurant, a temporary sanctuary of warmth. Outside the window, streetlights shone dimly on the road, casting the red brick into deep shadows that seemed even more still, and more silent, than the forest.
         </p>
 
-        <figure class="essay-figure">
-        <img src="snow_pics/mediterranean.jpeg" alt="Dinner">
-        <figcaption>Dinner</figcaption>
-        </figure>
-
-        <h2>Northbound</h2>
+<h2>Northbound</h2>
 
         <p>
         P, an Ohio native, remarked that Hocking Hills was the best scenery Ohio had to offer, which meant it was likely just slightly better than the worst scenery in West Virginia. Though highly popular within the state, it remained largely unknown outside of it. Since the drive from Athens to Ann Arbor would take more than four hours, we decided to stop there halfway and take a short walk.
@@ -463,13 +552,18 @@
         <p>
         The path threaded back and forth between these stone walls, descending until it reached the bottom of the gorge, where fallen leaves lay thick underfoot. Here and there, exposed roots reached out from cracks in the rock, as if searching in the silence for another point of support.
         </p>
+    </div>
 
-        <div class="image-grid cols-3">
-        <figure><img src="snow_pics/hocking2.jpeg" alt="A wall of rock rose in stacked ledges"><figcaption>A wall of rock rose in stacked ledges</figcaption></figure>
-        <figure><img src="snow_pics/pond.jpeg" alt="A pond covered with thin ice"><figcaption>A pond covered with thin ice</figcaption></figure>
-        </div>
-
-        <p>
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="snow_pics/kaymoor.jpeg" alt="A safety board at the Kaymoor mining site">
+        <figcaption>A safety board at the Kaymoor mining site</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
+<p>
         Around one bend, we came upon a shallow pool, its surface filmed over with thin, early-winter ice. The ice resembled a net temporarily woven out of innumerable fine fractures, so delicate they looked like pencil marks drawn across the water. Dead leaves had fallen onto the surface and were held there lightly, like unfinished sentences suspended between air and water.
         </p>
 
@@ -494,13 +588,8 @@
         <div class="epigraph-divider">&mdash;</div>
 
         <p>July 2026; translated and revised from the <a href="https://mp.weixin.qq.com/s/KJo3p51YZrSRkcpyLNwfKA">original Chinese</a> version from December 2025</p>
-        <figure class="essay-figure route-map">
-        <img src="snow_pics/trip.png" alt="The trip crossing eight states: Michigan, Ohio, Kentucky, Tennessee, South Carolina, North Carolina, Virginia, West Virginia">
-        <figcaption>The trip crossing eight states: Michigan, Ohio, Kentucky, Tennessee, South Carolina, North Carolina, Virginia, West Virginia</figcaption>
-        </figure>
 
-
-        <hr class="reading-divider" />
+<hr class="reading-divider" />
 
 
         <footer class="footnotes">
@@ -523,11 +612,19 @@
                 </li>
             </ol>
         </footer>
-  </main>
+    </div>
 
-  <hr>
-  <p><a href="writings.html">Back to writings</a></p>
-  <script src="reader-controls.js" defer></script>
-  <script src="bg-experiment.js" defer></script>
+    <div class="col2">
+      <figure class="essay-figure">
+        <img src="snow_pics/pond.jpeg" alt="A pond covered with thin ice">
+        <figcaption>A pond covered with thin ice</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
+      <p><a href="writings.html">Back to writings</a></p>
+    </div>
+  </div>
 </body>
 </html>

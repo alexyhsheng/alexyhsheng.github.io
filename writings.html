@@ -1,82 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Non-math writings - Alex Sheng</title>
-  <!-- Same minimal styling as index.html -->
   <style>
     body {
       background-color: #f9f9f9;
-      font-size: 20px;
-      margin-left: 24px;
-      line-height: 1.4;
     }
 
-    h1 small {font-size: 0.6em;}
-
-    a { color: #410595; }
-
-    /* Keep the picture close to the left-aligned biography, not at the edge of the screen. */
-    .introduction {
-      max-width: 1250px;
-      display: flow-root;
+    .col1 {
+      width: 61.8%;
+      float: right;
     }
 
-    h1{
-      font-size: 1.5em;
+    .col1 > :first-child {
+      margin-top: 0;
     }
 
-    h2{
-      font-size: 1.25em;
+    .col2 {
+      width: 38.2%;
+      float: left;
     }
 
-    h3{
-      font-size: 1.1em;
+    .col2 img {
+      display: block;
+      width: 93%;
+      height: auto;
+      margin: 0.15em 0 0 0;
     }
 
-    hr {
-     max-width: 1250px;
+    .col2 p {
+      width: 93%;
       margin-left: 0;
     }
 
-    main ul {
+    h1 {
+      text-align: center;
+    }
+
+    .col1 ul {
       font-family: "Times New Roman", Times, "Yuanti SC", "STYuanti-SC-Regular", "PingFang SC", sans-serif;
-    }
-
-    .portrait {
-      float: right;
-      width: 350px;
-      max-width: 35%;
-      height: auto;
-      margin: 0.25em 0 1em 1.5em;
-      aspect-ratio: 16/9;
-      object-fit: cover;
-      object-position: center;
-    }
-
-    @media (max-width: 600px) {
-      .portrait {
-        float: none;
-        display: block;
-        max-width: 100%;
-        margin: 0 0 1em 0;
-      }
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Non-math writings</h1>
-  </header>
+  <h1>Non-math writings</h1>
 
-  <hr>
-
-  <main>
-    <div class="introduction">
-      <img class="portrait" src="assets/xenakis2.png" alt="Artwork accompanying the writings page" width="200">
-
-      <p>These are mainly essays and reflections on music, travel, philosophy, and their intersections—written, to borrow from <a href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/">Orwell</a>, mostly out of “aesthetic enthusiasm” and “sheer egoism.”</p>
+  <div class="row">
+    <div class="col1">
+      <p>These are some essays and reflections on music, travel, philosophy, and their intersections—written, to borrow from <a href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/">Orwell</a>, out of “aesthetic enthusiasm” and “sheer egoism.”</p>
 
       <h3>2026</h3>
       <ul>
@@ -109,18 +81,13 @@
         <li><a href="https://mp.weixin.qq.com/s/b4iXWNLGDDshlVXyOQxw0A">二零二零年阅读劄记</a></li>
         <li><a href="https://mp.weixin.qq.com/s/fJoZPYdE78a8X_m-7FSiKA">简谈一部英国歌剧的文学和社会背景：Acis and Galatea</a></li>
         <li><a href="https://mp.weixin.qq.com/s/_wPQFxA-l9xM0IVSPOoOIg">暴风雨中的哲思：分析贝多芬d小调第十七号钢琴奏鸣曲，Op. 31, No. 2</a></li>
-        <li><a href="https://mp.weixin.qq.com/s/u02q53_oja9-kzzsNoW30g">听弹拉赫《肖邦主题变奏曲》Op. 22</a></li>
-        <li><a href="https://mp.weixin.qq.com/s/mVT3lOv_9T4Ny9CK8ykuyw">历史的终结与最后的人</a></li>
-        <li><a href="https://mp.weixin.qq.com/s/GbUGu5l3R6nwFrN1yyGnTw">Great Expectations</a></li>
       </ul>
     </div>
 
-
-  </main>
-
-  <hr>
-
-  <p><a href="index.html">home</a></p>  
-  <script src="bg-experiment.js" defer></script>
+    <div class="col2">
+      <img src="assets/xenakis2.png" alt="Artwork accompanying the writings page" width="75%">
+      <p><a href="index.html">home</a></p>
+    </div>
+  </div>
 </body>
 </html>

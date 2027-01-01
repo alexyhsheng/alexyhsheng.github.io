@@ -1,223 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alex Sheng</title>
- 
-  <!-- Mostly browser-default HTML, with only colors, slightly larger text, and portrait placement customized. -->
-  <!--#6e00c7-->
-  <!--#f0f4ff-->
-  <!--#D1C6D6 emerton-->
-  <!--#410595 danny calegari link-->
-  <!--      font-family:
-        Iowan Old Style,
-        "Palatino Linotype",
-        "Book Antiqua",
-        "Songti SC",
-        "STSong",
-        "Noto Serif CJK SC",
-        "SimSun",
-        serif;
-      line-height: 1.4;-->
   <style>
     body {
       background-color: #f9f9f9;
-      font-size: 20px;
-      margin-left: 24px;
-      line-height: 1.4;
     }
 
-    h1 small {font-size: 0.65em;}
-
-    h1{
-      font-size: 1.5em;
+    .col1 {
+      width: 61.8%;
+      float: right;
     }
 
-    h2{
-      font-size: 1.25em;
+    .col1 > :first-child {
+      margin-top: 0;
     }
 
-    h3{
-      font-size: 1.1em;
+    .col2 {
+      width: 38.2%;
+      float: left;
     }
 
+    .col2 img {
+      display: block;
+      width: 93%;
+      height: auto;
+      margin: 0.15em 0 0 0;
+    }
 
-    hr {
-     max-width: 1250px;
+    .col2 h2,
+    .col2 p {
+      width: 93%;
       margin-left: 0;
     }
 
-    header,
-    main {
-      max-width: 1250px;
-    }
-
-    details.student-comments {
-      margin-top: 0.75em;
+    h1 {
+      text-align: center;
     }
 
     details.student-comments summary {
       cursor: pointer;
     }
 
-    details.student-comments blockquote {
-      margin: 0.8em 0 0.8em 0.5em;
-      padding-left: 1em;
-      border-left: 2px solid rgba(128, 128, 128, 0.4);
-      font-size: 0.92em;
-    }
-
     details.student-comments .quote-source {
       display: block;
       margin-top: 0.25em;
-      font-size: 0.88em;
-      opacity: 0.75;
-    }
-
-    a { color: #410595; }
-
-    /* Keep the picture close to the left-aligned biography, not at the edge of the screen. */
-    .introduction {
-      max-width: 1250px;
-      display: flow-root;
-    }
-
-    .portrait {
-      float: right;
-      width: 295px;
-      aspect-ratio: 4/3;
-      max-width: 35%;
-      object-fit: cover;
-      object-position: center;
-      height: auto;
-      margin: 0.7em 0 1em 1.5em;
-    }
-
-    @media (max-width: 600px) {
-      .portrait {
-        float: none;
-        display: block;
-        max-width: 100%;
-        margin: 0 0 1em 0;
-      }
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Alex Sheng &nbsp;<small> 盛云翰</small></h1>
-  </header>
+  <h1>Alex Sheng &nbsp;<small>盛云翰</small></h1>
 
-<hr>
+  <div class="row">
+    <div class="col1">
+      <h2>About Me</h2>
+      <p>I am a third-year <strong>PhD student in Mathematics</strong> at the University of Michigan, Ann Arbor. My advisor is Danny Forger.</p>
+      <p>I obtained my <strong>B.A. in Mathematics with Honors</strong> at the University of Chicago from 2020 to 2024. I was born and raised in Hefei, China.</p>
+      <p>I am interested in applying novel mathematical and ML methods to biology—specifically, sleep, circadian rhythms, and wearable devices. Before working in applied math, I was trained in number theory and homotopy theory.</p>
+      <p>For more information, see my <a href="files/cv.pdf">CV</a>.</p>
 
-  <main>
-    <div class="introduction">
-      <img class="portrait" src="assets/profile.jpeg" alt="Portrait of Alex Sheng" width="350">
+      <h2 id="papers">Research Work</h2>
+      <ul>
+        <li><i>Modeling Sleep Dynamics for Long-Term Psychiatric Risk Prediction</i> (In preparation.)</li>
+        <li><i>Performed Bach Trio Sonatas Reveal Topological Encoding of Polyphonic Music</i> (In preparation.)</li>
+      </ul>
 
-      <p>I am a third-year <strong>PhD student in Mathematics</strong> at the University of Michigan, Ann Arbor.<br>
-        My advisor is Danny Forger. Here is my <a href="files/cv.pdf">cv</a>.</p>
+      <h2 id="writings">Expository Writing</h2>
+      <h4>Number Theory:</h4>
+      <ul>
+        <li><a href="files/lv.pdf">Lawrence-Venkatesh</a></li>
+        <li><a href="files/kolyvagin.pdf">Kolyvagin systems</a></li>
+        <li><a href="files/ribet.pdf">Ribet's converse to Herbrand's theorem</a></li>
+        <li><a href="files/ff.pdf">Good reduction and Fargues-Fontaine</a></li>
+        <li><a href="files/cm.pdf">Complex multiplication</a></li>
+      </ul>
+      <h4>Homotopy Theory:</h4>
+      <ul>
+        <li><a href="files/cofree.pdf">Cofreeness of Lubin-Tate theory</a></li>
+        <li><a href="files/power.pdf">Power operations and HKR character theory</a></li>
+        <li><a href="files/real.pdf">Notes on real orientations</a></li>
+        <li><a href="files/realizing.pdf">On realizing rational and polynomial cohomology rings</a></li>
+        <li><a href="files/ktheory.pdf">Elements of complex K-theory</a></li>
+      </ul>
+      <h4>Miscellaneous:</h4>
+      <ul>
+        <li><a href="files/tcnn.pdf">From the topology of natural images to Topological CNNs</a></li>
+        <li><a href="files/cohen.pdf">The structure theory of complete local rings</a></li>
+        <li><a href="files/tree.pdf">Phylogenetic Treespace</a></li>
+        <li><a href="files/hodge.pdf">Kähler manifolds and Hodge theory</a></li>
+      </ul>
 
-      <p>I obtained <strong>B.A. in Mathematics with Honors</strong> at the University of Chicago from 2020 to 2024.<br>
-        Before that, I went to high school in the beautiful city of Maastricht in the Netherlands.<br>
-        Before that, I was born and raised in Hefei, China.</p>
-      <p>You can reach me at: yhsheng at umich dot edu.</p>
+      <h2 id="talks">Talks</h2>
+      <ul>
+        <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/155278-21919167.html">Can you hear the shape of music?</a>, Student AIM Seminar, December 2, 2026</li>
+        <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/154083-21917132.html">From modular forms to algebraic topology</a>, Student Number Theory Seminar, October 28, 2026</li>
+        <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/146612-21899351.html">From the Topology of Natural Images to Topological CNNs</a>, Student AIM Seminar, March 18, 2026</li>
+        <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/140876-21887760.html">The S-unit equation</a>, Student Number Theory Seminar, October 22, 2025</li>
+        <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/138969-21884381.html">Kolyvagin systems</a>, RTG Number Theory Seminar, October 3, 2025</li>
+        <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/134252-21874053.html">Ribet's converse to Herbrand's theorem</a>, Student Number Theory Seminar, March 26, 2025</li>
+      </ul>
+
+      <h2 id="teaching">Teaching</h2>
+      <p>At Michigan, I have taught the Calculus sequence multiple times:</p>
+      <ul>
+        <li>MATH 115 — F24, F25</li>
+        <li>MATH 116 — W25, W26, F26</li>
+      </ul>
+      <p>I have also mentored undergraduates on:</p>
+      <ul>
+        <li>Transfer systems (REU, Alena &amp; Edward, Summer 2026)</li>
+        <li>Topology and Galois theory (DRP, Xiangnong Wu, Summer 2025)</li>
+      </ul>
+      <details class="student-comments">
+        <summary>Selected student comments</summary>
+        <blockquote>
+          “Alex is so nice and such a great teacher, honestly I always hated math in high school but he has such passion for the material that it really changed how I see it. … Whenever me or my group finished early Alex would ask us a math question that wasn’t covered by the textbook/lecture, that might sound awful (and if I heard that a year ago I would agree with you), but Alex showed such pure interest in the matter that I couldn’t help but also be interested.”
+          <span class="quote-source">— MATH 115, Fall 2024</span>
+        </blockquote>
+        <blockquote>
+          “Alex Sheng did a wonderful job at facilitating the learning experience of students. He always checked in with students to make sure they [understood] what was happening. Alex Sheng also pushed students to understand the why as well as the how of everything we did.”
+          <span class="quote-source">— MATH 115, Fall 2024</span>
+        </blockquote>
+        <blockquote>
+          “I think Alex does a great job letting students figure out the material on their own instead of giving them the answer straight away. When [it’s] a mutual misunderstanding of the material, Alex does a good job talking to the whole class.”
+          <span class="quote-source">— MATH 115, Fall 2025</span>
+        </blockquote>
+        <blockquote>
+          “Alex does a great job keeping the class in focus and keeping the curriculum streamlined and interactive. He asks many questions and allows all students to speak.”
+          <span class="quote-source">— MATH 116, Winter 2026</span>
+        </blockquote>
+        <blockquote>
+          “He was a great teacher! He cared about making sure we understood what was happening and was very patient with our class. He was always available to help with questions and was reassuring before midterms that we’d get through it.”
+          <span class="quote-source">— MATH 116, Fall 2026</span>
+        </blockquote>
+      </details>
+
+      <h2>Other Interests</h2>
+      <ul>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="writings.html">Non-math writings</a></li>
+        <li><a href="reading.html">Reading list</a></li>
+      </ul>
     </div>
 
-    <hr>
-
-    <h2 id="research">Research interests</h2>
-    <p>I am interested in applying novel mathematical and ML methods to problems in biology—specifically, sleep, circadian rhythms, and wearable devices.</p>
-    <p>In terms of pure-math background, I was trained in number theory and homotopy theory.</p>
-
-    <h2 id="papers">Papers</h2>
-    <p><strong>Modeling Sleep Dynamics for Long-Term Psychiatric Risk Prediction.</strong> In preparation.</p>
-    <p><strong>Performed Bach Trio Sonatas Reveal Topological Encoding of Polyphonic Music.</strong> In preparation.</p>
-
-    <hr>
-
-    <h2 id="writings">Writings</h2>
-
-    <h3>Number theory</h3>
-    <ul>
-      <li><a href="files/lv.pdf">Lawrence-Venkatesh</a></li>
-      <li><a href="files/kolyvagin.pdf">Kolyvagin systems</a></li>
-      <li><a href="files/ribet.pdf">Ribet's converse to Herbrand's theorem</a></li>
-      <li><a href="files/ff.pdf">Good reduction and Fargues-Fontaine</a></li>
-      <li><a href="files/cm.pdf">Complex multiplication</a></li>
-    </ul>
-
-    <h3>Homotopy theory</h3>
-    <ul>
-      <li><a href="files/cofree.pdf">Cofreeness of Lubin-Tate theory</a></li>
-      <li><a href="files/power.pdf">Power operations and HKR character theory</a></li>
-      <li><a href="files/real.pdf">Notes on real orientations</a></li>
-      <li><a href="files/realizing.pdf">On realizing rational and polynomial cohomology rings</a></li>
-      <li><a href="files/ktheory.pdf">Elements of complex K-theory</a></li>
-    </ul>
-
-    <h3>Miscellaneous</h3>
-    <ul>
-      <li><a href="files/tcnn.pdf">From the topology of natural images to Topological CNNs</a></li>
-      <li><a href="files/cohen.pdf">The structure theory of complete local rings</a></li>
-      <li><a href="files/tree.pdf">Phylogenetic Treespace</a></li>
-      <li><a href="files/hodge.pdf">Kähler manifolds and Hodge theory</a></li>
-    </ul>
-
-    <hr>
-
-    <h2 id="talks">Talks</h2>
-    <ul>
-      <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/155278-21919167.html">Can you hear the shape of music?</a>, Student AIM Seminar, December 2, 2026</li>
-      <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/154083-21917132.html">From modular forms to algebraic topology</a>, Student Number Theory Seminar, October 28, 2026</li>
-      <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/146612-21899351.html">From the Topology of Natural Images to Topological CNNs</a>, Student AIM Seminar, March 18, 2026</li>
-      <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/140876-21887760.html">The S-unit equation</a>, Student Number Theory Seminar, October 22, 2025</li>
-      <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/138969-21884381.html">Kolyvagin systems</a>, RTG Number Theory Seminar, October 3, 2025</li>
-      <li><a href="https://lsa.umich.edu/math/news-events/all-events.detail.html/134252-21874053.html">Ribet's converse to Herbrand's theorem</a>, Student Number Theory Seminar, March 26, 2025</li>
-    </ul>
-
-    <hr>
-
-    <h2 id="teaching">Teaching</h2>
-    <p>At the University of Michigan, I have taught the Calculus sequence (Math 115, 116) for five semesters. I have also mentored undergraduates on:</p>
-    <ul>
-      <li>Transfer systems (REU, Alena &amp; Edward, Summer 2026)</li>
-      <li>Topology and Galois theory (DRP, Xiangnong Wu, Summer 2025)</li>
-    </ul>
-    <p>At the University of Chicago, I have served as a teaching assistant for Basic Algebra II &amp; III and Introduction to Algebraic Geometry.</p>
-    <details class="student-comments">
-      <summary>Selected student comments</summary>
-      <blockquote>
-        “Alex is so nice and such a great teacher, honestly I always hated math in high school but he has such passion for the material that it really changed how I see it. … Whenever me or my group finished early Alex would ask us a math question that wasn’t covered by the textbook/lecture, that might sound awful (and if I heard that a year ago I would agree with you), but Alex showed such pure interest in the matter that I couldn’t help but also be interested.”
-        <span class="quote-source">— MATH 115, Fall 2024</span>
-      </blockquote>
-      <blockquote>
-        “Alex Sheng did a wonderful job at facilitating the learning experience of students. He always checked in with students to make sure they [understood] what was happening. Alex Sheng also pushed students to understand the why as well as the how of everything we did.”
-        <span class="quote-source">— MATH 115, Fall 2024</span>
-      </blockquote>
-      <blockquote>
-        “I think Alex does a great job letting students figure out the material on their own instead of giving them the answer straight away. When [it’s] a mutual misunderstanding of the material, Alex does a good job talking to the whole class.”
-        <span class="quote-source">— MATH 115, Fall 2025</span>
-      </blockquote>
-      <blockquote>
-        “Alex does a great job keeping the class in focus and keeping the curriculum streamlined and interactive. He asks many questions and allows all students to speak.”
-        <span class="quote-source">— MATH 116, Winter 2026</span>
-      </blockquote>
-      <blockquote>
-        “He was a great teacher! He cared about making sure we understood what was happening and was very patient with our class. He was always available to help with questions and was reassuring before midterms that we’d get through it.”
-        <span class="quote-source">— MATH 116, Fall 2026</span>
-      </blockquote>
-    </details>
-
-    <hr>
-
-    <h2>Other interests</h2>
-      <p><a href="music.html">Music</a><br>
-      <a href="writings.html">Non-math writings</a><br>
-      <a href="reading.html">Reading list</a></p>
-  </main>
-
-  <hr>
-  <script src="bg-experiment.js" defer></script>
+    <div class="col2">
+      <img src="assets/profile.jpeg" alt="Portrait of Alex Sheng" width="75%">
+      <h2>Contact</h2>
+      <p>
+        Email: yhsheng [at] umich [dot] edu
+      </p>
+    </div>
+  </div>
 </body>
 </html>

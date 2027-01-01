@@ -1,218 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Reading list - Alex Sheng</title>
-  <!-- Same minimal styling as index.html -->
   <style>
     body {
+      margin: 16px 20px 44px 16px;
       background-color: #f9f9f9;
-      font-size: 20px;
-      margin-left: 24px;
+      color: #000;
+      font-family: Times, "Times New Roman", serif;
+      font-size: 14px;
       line-height: 1.4;
     }
 
-    ul {
-      font-size: 18px;
-    }
-
-    h1{
-      font-size: 1.5em;
-    }
-
-    h2{
-      font-size: 1.25em;
+    h1 {
+      font-size: 1.6em;
+      margin: 0 0 10px 0;
     }
 
     hr {
-     max-width: 1250px;
-      margin-left: 0;
+      border: none;
+      border-top: 1px solid #888;
+      margin: 10px 0;
     }
 
-    a { color: #410595; }
-
-    /* Keep the picture close to the left-aligned biography, not at the edge of the screen. */
-    .introduction {
-      max-width: 1250px;
-      display: flow-root;
-    }
- 
-    .portrait {
-      float: right;
-      width: 300px;
-      max-width: 35%;
-      height: auto;
-      margin: 0 0 1em 1.5em;
+    h2.year {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #000;
+      margin: 8px 0 6px 0;
     }
 
-    @media (max-width: 600px) {
-      .portrait {
-        float: none;
-        display: block;
-        max-width: 100%;
-        margin: 0 0 1em 0;
-      }
+    ul.reading {
+      list-style: none;
+      margin: 0 0 10px 0;
+      padding: 0;
     }
 
-    .year-block {
-      max-width: 1250px;
-      display: flow-root;
+    ul.reading li {
+      position: relative;
+      padding-left: 21px;
+      margin: 2px 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='9' viewBox='0 0 10 10'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='35%25' r='65%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='45%25' stop-color='%23666666'/%3E%3Cstop offset='100%25' stop-color='%23111111'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='5' cy='5' r='4.3' fill='url(%23g)' stroke='%23222' stroke-width='0.6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: 2px 0.38em;
     }
 
-    .year-image {
-      float: right;
-      width: 350px;
-      max-width: 35%;
-      aspect-ratio: 16/9;
-      height: auto;
-      object-fit: cover;
-      object-position: center;
-      margin: 0.25em 0 1em 1.5em;
+    .note {
+      font-size: 0.85em;
+      color: #666;
     }
 
-    @media (max-width: 600px) {
-      .year-image {
-        float: none;
-        display: block;
-        max-width: 100%;
-        margin: 0 0 1em 0;
-      }
+    p.home {
+      margin-top: 12px;
     }
-
-
   </style>
 </head>
 <body>
-  <header>
-    <h1>Reading list</h1>
-  </header>
+  <h1>Reading list</h1>
 
   <hr>
+  <h2 class="year">2025</h2>
 
-  <main>
-    <div class="introduction">
-
-      <div class="year-block">
-      <img class="year-image" src="assets/courbet.jpg" alt="Artwork for 2025 reading list">
-
-      <p>I keep a list of books I have read and found interesting. I'm always happy to chat about any of these titles, share recommendations, or find something to read together.</p>
-
-
-
-      <h2>2025</h2>
-
-      <!-- British literature -->
-      <ul>
-<li>William Faulkner: <i>The Sound and the Fury</i></li>
-<li>Shakespeare: <i>King John</i>; <i>Edward III</i></li>
-<li>Virginia Woolf: <i>Mrs Dalloway</i></li>
-</ul>
-
-      <!-- German-language literature -->
-      <ul>
-<li>Theodor Storm: <i>Immensee</i></li>
-<li>Stefan Zweig: <i>Brief einer Unbekannten</i></li>
-</ul>
-
-      <!-- Russian literature -->
-      <ul>
-<li>Fyodor Dostoevsky: <i>Demons</i>&nbsp; <span style="font-size: 0.8em; color: #666;">(tr. Robert A. Maguire)</span></li>
-<li>托尔斯泰《复活》（石枕川 译） <span style="font-size: 0.8em; color: #666;">(Leo Tolstoy: <i>Resurrection</i>)</span></li>
-</ul>
-
-      <!-- Japanese literature -->
-      <ul>
-<li>川端康成《雪国》、《伊豆的舞女》、《舞姬》、《山音》（陈德文 译） <span style="font-size: 0.8em; color: #666;">(Yasunari Kawabata: <i>Snow Country</i>; <i>The Dancing Girl of Izu</i>; <i>Maihime</i>; <i>The Sound of the Mountain</i>)</span></li>
-<li>村上春树《世界尽头与冷酷仙境》、《1973年的弹子球》（林少华 译） <span style="font-size: 0.8em; color: #666;">(Haruki Murakami: <i>Hard-Boiled Wonderland and the End of the World</i>; <i>Pinball, 1973</i>)</span></li>
-</ul>
-
-      <!-- Chinese-language literature -->
-      <ul>
-<li>白先勇《孽子》</li>
-<li>张爱玲《半生缘》</li>
-</ul>
-
-    </div>
-
-    <hr>
-
-    <div class="year-block">
-    <img class="year-image" src="assets/edward.jpeg" alt="Artwork for 2026 reading list">
-
-    <h2>2026</h2>
-
-    <!-- British literature -->
-    <ul>
-<li>Saul Bellow: <i>The Victim; Herzog; Ravelstein</i></li>
-<li>George Eliot: <i>Daniel Deronda</i></li>
-<li>E. M. Forster: <i>Maurice</i></li>
-<li>D. H. Lawrence: <i>The Plumed Serpent</i></li>
-</ul>
-
-    <!-- German-language literature -->
-    <ul>
-<li>Johann Wolfgang von Goethe: <i>Die Leiden des jungen Werthers</i></li>
-<li>Bernhard Schlink: <i>Der Vorleser</i></li>
-</ul>
-
-    <!-- Turkish literature -->
-    <ul>
-<li>Leylâ Erbil: <i>A Strange Woman</i> &nbsp;<span style="font-size: 0.8em; color: #666;">(tr. Nermin Menemencioğlu & Amy Spangler)</span></li>
-<li>Tezer Özlü: <i>Cold Nights of Childhood</i>; <i>Journey to the Edge of Life</i> &nbsp;<span style="font-size: 0.8em; color: #666;">(tr. Maureen Freely)</span></li>
-</ul>
-
-    <!-- Japanese literature -->
-    <ul>
-<li>川端康成《湖》、《睡美人》（陈德文 译） <span style="font-size: 0.8em; color: #666;">(Yasunari Kawabata: <i>The Lake</i>; <i>The House of the Sleeping Beauties</i>)</span></li>
-<li>谷崎润一郎《细雪》（陆求实 译）<span style="font-size: 0.8em; color: #666;">(Jun'ichirō Tanizaki: <i>The Makioka Sisters</i>)</span></li>
-</ul>
-
-    <!-- Chinese-language literature -->
-    <ul>
-<li>韩少功《日夜书》</li>
-<li>李洱《花腔》</li>
-<li>张爱玲《第一炉香》、《第二炉香》、《茉莉香片》、《心经》、《倾城之恋》、《金锁记》、《封锁》</li>
-</ul>
-
-    <!--
-
-      <li>谷崎润一郎《少将滋干之母》（王述坤译）11/26 <span class="translation">(Jun'ichirō Tanizaki: <i>Captain Shigemoto's Mother</i>)</span></li>
-      <li>谷崎润一郎《细雪》（陆求实译）11/26 <span class="translation">(Jun'ichirō Tanizaki: <i>The Makioka Sisters</i>)</span></li>
-      <li>Johann Wolfgang von Goethe: <i>Die Leiden des jungen Werthers</i></li>
-      《掌小说集》（高慧勤、徐建雄译） <i>Palm-of-the-Hand Stories</i>
-      <li>Clarice Lispector: <i>The Passion According to G.H.</i> (tr. Idra Novey)</li>
-      Adam Bede
-      Musil
-
-      jean genet
-
-      dante
-      melville
-      -->
-    </div>
-
-    <hr>
-
-    <div class="year-block">
-    <img class="year-image" src="assets/fuseli2.jpg" alt="Artwork for 2027 reading list">
-
-    <h2>2027</h2>
-
-    <!-- Russian literature -->
-    <ul>
-<li>Mikhail Lermontov: <i>A Hero of Our Time</i> &nbsp;<span style="font-size: 0.8em; color: #666;">(tr. Paul Foote)</span></li>
-</ul>
-    </div>
-    </div>
-
-  </main>
+  <ul class="reading">
+    <li>川端康成《雪国》（陈德文 译）</li>
+    <li>Virginia Woolf: <i>Mrs Dalloway</i></li>
+    <li>Theodor Storm: <i>Immensee</i></li>
+    <li>张爱玲《半生缘》</li>
+    <li>Shakespeare: <i>King John</i></li>
+    <li>村上春树《1973年的弹子球》（林少华 译）</li>
+    <li>Fyodor Dostoevsky: <i>Demons</i> <span class="note">(tr. Robert A. Maguire)</span></li>
+    <li>川端康成《山音》（陈德文 译）</li>
+    <li>Stefan Zweig: <i>Brief einer Unbekannten</i></li>
+    <li>白先勇《孽子》</li>
+    <li>William Faulkner: <i>The Sound and the Fury</i></li>
+    <li>川端康成《伊豆的舞女》（陈德文 译）</li>
+    <li>托尔斯泰《复活》（石枕川 译）</li>
+    <li>Shakespeare: <i>Edward III</i></li>
+    <li>村上春树《世界尽头与冷酷仙境》（林少华 译）</li>
+    <li>川端康成《舞姬》（陈德文 译）</li>
+  </ul>
 
   <hr>
+  <h2 class="year">2026</h2>
 
-  <p><a href="index.html">home</a></p>
+  <ul class="reading">
+    <li>E. M. Forster: <i>Maurice</i></li>
+    <li>张爱玲《金锁记》</li>
+    <li>Bernhard Schlink: <i>Der Vorleser</i></li>
+    <li>谷崎润一郎《细雪》（陆求实 译）</li>
+    <li>Saul Bellow: <i>Herzog</i></li>
+    <li>张爱玲《第一炉香》</li>
+    <li>Tezer Özlü: <i>Cold Nights of Childhood</i> <span class="note">(tr. Maureen Freely)</span></li>
+    <li>韩少功《日夜书》</li>
+    <li>George Eliot: <i>Daniel Deronda</i></li>
+    <li>川端康成《睡美人》（陈德文 译）</li>
+    <li>张爱玲《倾城之恋》</li>
+    <li>Saul Bellow: <i>The Victim</i></li>
+    <li>Leylâ Erbil: <i>A Strange Woman</i> <span class="note">(tr. Nermin Menemencioğlu &amp; Amy Spangler)</span></li>
+    <li>张爱玲《封锁》</li>
+    <li>Johann Wolfgang von Goethe: <i>Die Leiden des jungen Werthers</i></li>
+    <li>李洱《花腔》</li>
+    <li>张爱玲《茉莉香片》</li>
+    <li>D. H. Lawrence: <i>The Plumed Serpent</i></li>
+    <li>川端康成《湖》（陈德文 译）</li>
+    <li>张爱玲《第二炉香》</li>
+    <li>Tezer Özlü: <i>Journey to the Edge of Life</i> <span class="note">(tr. Maureen Freely)</span></li>
+    <li>Saul Bellow: <i>Ravelstein</i></li>
+    <li>张爱玲《心经》</li>
+  </ul>
 
+  <hr>
+  <h2 class="year">2027</h2>
 
-  <script src="bg-experiment.js" defer></script>
+  <!-- Russian literature -->
+  <ul class="reading">
+    <li>Mikhail Lermontov: <i>A Hero of Our Time</i> <span class="note">(tr. Paul Foote)</span></li>
+  </ul>
+
+  <hr>
+  <p class="home"><a href="index.html">home</a></p>
 </body>
 </html>

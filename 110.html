@@ -1,82 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>A Hegelian reading of Beethoven’s Op. 110 - Alex Sheng</title>
-  <link rel="stylesheet" href="essay.css">
   <style>
-    .essay p.subsection-heading {
+    body {
+      background-color: #f9f9f9;
+      max-width: 1180px;
+      margin: 24px auto 64px;
+      padding: 0 6%;
+    }
+
+    .row::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    .col1 {
+      width: 61.8%;
+      float: right;
+    }
+
+    .col2 {
+      width: 38.2%;
+      float: left;
+    }
+
+    .row + .row {
+      margin-top: 1em;
+    }
+
+    .row > .col1 > :first-child {
+      margin-top: 0;
+    }
+
+    .row > .col1 > :last-child {
+      margin-bottom: 0;
+    }
+
+    .col2 figure {
+      margin: 0 0 1.5em 0;
+    }
+
+    .col2 figure:first-child {
+      margin-top: 0.25em;
+    }
+
+    .col2 img {
+      width: 93%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      mix-blend-mode: multiply;
+    }
+
+    .col2 figcaption {
+      width: 93%;
+      margin-top: 0.35em;
+      font-size: 0.85em;
+      color: #666;
+      font-style: italic;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .col1 h2 {
+      margin-top: 3.6em;
+      margin-bottom: 1em;
+    }
+
+    .col1 .epigraph-divider + h2 {
+      margin-top: 0;
+    }
+
+    .epigraph {
+      margin-bottom: 1em;
+    }
+
+    .epigraph-source {
+      text-align: right;
+    }
+
+    .epigraph-divider {
+      text-align: center;
+      margin: 1.5em 0;
+    }
+
+    .scene-break {
+      text-align: center;
+      margin: 1.6em 0;
+    }
+
+    .quote-translation {
+      display: block;
+      font-size: 0.92em;
+      color: #555;
+    }
+
+    .footnotes {
+      font-size: 0.85em;
+    }
+
+    .footnotes ol {
+      padding-left: 1.5em;
+    }
+
+    .col1 p.subsection-heading {
       text-align: right;
       font-weight: bold;
       margin-top: 2em;
       margin-bottom: 1em;
     }
 
-    .essay p.harmonic-progression {
+    .col1 p.harmonic-progression {
       text-align: center;
       margin: 1.25em 0;
     }
-
-    /* Uniform 90% width matching fire.html and snow.html, preserving natural aspect ratios */
-    .essay .essay-figure img {
-      display: block;
-      width: 90%;
-      max-width: 100%;
-      height: auto;
-      aspect-ratio: auto;
-      object-fit: contain;
-      margin: 0 auto;
+    body {
+      font-family: "Baskerville", "Libre Baskerville", "Songti SC", "STSong", Georgia, serif;
+      font-size: 18px;
+      line-height: 1.58;
     }
 
-    .essay .image-grid {
-      width: 90%;
-      margin: 2em auto;
-    }
-
-    .essay .image-grid.cols-2 img {
-      display: block;
-      width: 100%;
-      max-width: 100%;
-      height: auto;
-      max-height: 460px;
-      aspect-ratio: auto;
-      object-fit: contain;
-      margin: 0 auto;
-    }
-
-    .essay .image-grid.cols-3 img {
-      display: block;
-      width: 100%;
-      max-width: 100%;
-      height: 360px;
-      aspect-ratio: auto;
-      object-fit: contain;
-      margin: 0 auto;
-    }
-
-    @media (max-width: 650px) {
-      .essay .essay-figure img,
-      .essay .image-grid {
-        width: 100%;
-      }
-
-      .essay .image-grid.cols-3 img {
-        height: auto;
-        max-height: 420px;
-      }
+    .col1 p:not(.subsection-heading):not(.harmonic-progression):not(.epigraph-source):not(.scene-break),
+    .col1 blockquote,
+    .col1 .footnotes li {
+      text-align: justify;
+      hyphens: auto;
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>A Hegelian reading of Beethoven’s Op. 110</h1>
-  </header>
+  <h1>A Hegelian reading of Beethoven’s Op. 110</h1>
 
-  <hr>
-
-  <main class="essay align-justify">
-        <div class="epigraph">
+  <div class="row">
+    <div class="col1">
+<div class="epigraph">
 <p class="epigraph-text">The life of Spirit is not the life that shrinks from death … but rather the life that endures it and maintains itself in it.</p>
 <p class="epigraph-source">— G. W. F. Hegel, <i>Phenomenology of Spirit</i>, Preface, § 32, trans. A. V. Miller</p>
 </div>
@@ -114,10 +176,7 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         Within the final trilogy of piano sonatas, Op. 110 possesses an almost apocalyptic character. If Op. 109 may be understood as a luminous elegy at the approach of death—its beauty at once worldly and immaculate—then Op. 111 resembles the ecstatic raving of a subject who has already crossed into another realm, like the Pythia of Delphi seized by divine madness. Released entirely from the constraints of earthly grammar, Op. 111 gestures toward an elsewhere that remains inherently unsayable. To adopt Hegelian terminology, Op. 109 belongs to the domain of <b>Consciousness</b> and <b>Self-Consciousness</b>, while Op. 111 presents the vision gained when the world is comprehended from the standpoint of <b>Absolute Knowing</b>.
         </p>
-<figure class="essay-figure">
-<img alt="Op. 110 as the mediating bond of Spirit within Beethoven’s final trilogy" src="110_pics/trilogy.png">
-<figcaption>Op. 110 as the mediating bond of <i>Spirit</i> within Beethoven’s final trilogy.</figcaption>
-</figure>
+
 <p>
         Op. 110, by contrast, occupies the position of <b>Spirit</b> within this interpretive sequence. It forms the bond between existence and its beyond: carrying the dying subject’s retrospective gaze upon life, gathering into its texture the suffering through which that life has passed, and attaining through dialectical struggle the possibility of a passage beyond it. Read in this light, <b>Op. 110 thus acquires a dual narrative: it can be heard simultaneously as the spiritual journey of an individual soul and as a compressed biography of <i>Spirit</i> as it unfolds through human experience.</b>
 </p>
@@ -125,17 +184,21 @@ To make the matter worse, even when one does arrive at a profound understanding 
         <h2>The First Movement</h2>
 
         <p class="subsection-heading">The first four measures</p>
+    </div>
 
+    <div class="col2">
+      <p><a href="writings.html">Back to writings</a></p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         The opening chord of this sonata is deceptively challenging. We begin by observing that the texture of the first four measures imitates that of a string quartet. The opening four-note chord must therefore be voiced with careful balance among its constituent parts. In shaping its tone, we should first attend to Beethoven’s own marking, <i>con amabilità</i>—with tenderness and affection—and <i>sanft</i>. I take <i>sanft</i> here to refer not merely to softness of dynamic but, more importantly, to delicacy of tone—a quiet simplicity supported by an underlying warmth, like a shaft of winter sunlight breaking through the gloom.
         </p>
 <p>
         Hermeneutically, this opening chord represents a newly born soul, innocent and unblemished. Yet within the work’s larger architecture, this soul exists only as retrieved within the recollection of a phenomenological observer who, having endured the passage of a lifetime, now stands at the threshold of death. If Op. 110 is indeed the retrospective gaze of a dying subject upon the trajectory of a life, the performer must articulate the chord’s paradoxical doubleness: it is at once the purity of the newborn soul and the gravitas of an aged consciousness looking backward upon that emergence.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 1–5" src="110_pics/mm1-5.png">
-<figcaption>mm. 1–5 <sup id="fnref:2"><a href="#fn:2">2</a></sup></figcaption>
-</figure>
+
 <p>
         As performers, we may choose to adopt one of two ontological conceptions regarding what the act of performance entails. On the one hand, we may view music as something that already exists within the fabric of time and space, such that the act of performance merely rescues it from a silent, inaccessible “shadow-realm,” bringing it into audibility. In performing Debussy’s <i>La cathédrale engloutie</i>, for instance, we <i>let</i> the distant chiming of bells be heard, but we do not ring the bells ourselves; the veiled, aqueous quality of the sound is the inevitable mark of that act of retrieval. On the other hand, we may hold that music possesses no prior existence before the moment of performance, but is brought forth <i>ex nihilo</i> in the very instant of its sounding.
         </p>
@@ -159,20 +222,38 @@ To make the matter worse, even when one does arrive at a profound understanding 
         </p>
 
         <p class="subsection-heading">The exposition</p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 1–5" src="110_pics/mm1-5.png">
+        <figcaption>mm. 1–5 <sup id="fnref:2"><a href="#fn:2">2</a></sup></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         From measure 5 onward, the right hand must preserve both the <i>cantabile</i> character of the vocal line and the luminous warmth of its sonority. Each key attack should be slow, allowing the melody to breathe naturally. The left hand, by contrast, must maintain absolute rhythmic stability and evenness. The extended crescendo beginning in measure 9 ascends inexorably toward its climax on the <i>sforzando</i> downbeat of measure 11. In Beethoven, dynamic markings are never merely atmospheric. Whereas a French impressionist crescendo might function as an ambient swell, here a crescendo must be shaped with rigorous specificity. The interpreter must pinpoint the peak of the phrase from the outset, for only then can the crescendo acquire directional force and achieve its full expressive intensity.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 6–17" src="110_pics/mm6-17.png">
-<figcaption>mm. 6–17</figcaption>
-</figure>
+
 <p>
         At measure 12, Beethoven shifts the texture entirely, introducing cascading thirty-second notes marked <i>leggiermente</i>. The staccato dot markings invite at least two interpretive readings: they may be understood as structural accents designed to bring specific pitches into the foreground; alternatively, they may suggest an even lighter and more evanescent articulation on these notes.
         </p>
 <p>
         In these measures, the left hand’s accompaniment figure ought to emulate the <i>pizzicato</i> of a double bass—a sequence of resonant, grounded pulsations. The fingers must not snap away from the keys too abruptly; a slight adhesion to the surface of the keys will give the notes greater weight and substance, though their duration must not exceed the note value. Because the harmony from measures 12 through 16 remains comparatively stable—revolving around the tonic and the dominant—the performance must evoke a state of weightless, shimmering suspension.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 6–17" src="110_pics/mm6-17.png">
+        <figcaption>mm. 6–17</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         Beginning in measure 17, however, the dynamic intensity increases rapidly as the harmonic rhythm also accelerates. The left-hand chords increase in frequency from one per measure to three, and ultimately to six, within a single bar. Everything points toward an impending rupture.
         </p>
@@ -191,10 +272,7 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         Beginning in measure 20, the upper voice introduces the secondary theme of the exposition, now established in the dominant key of E-flat major. Here, Beethoven appears to adhere to the Classical form with a transparent simplicity that contrasts with his middle-period works, where the constituent elements of sonata form are bound together through intricate transitions. The hermeneutic significance of this deliberate <i>bareness</i> will become fully evident in the third movement, where we shall return to its place within Beethoven’s late aesthetics.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 18–28" src="110_pics/mm18-28.png">
-<figcaption>mm. 18–28</figcaption>
-</figure>
+
 <p>
         Throughout measures 20 through 24, the overall dynamic must remain strictly <i>piano</i>. I am reminded here of faint stars suspended in a clear night sky, glowing quietly with stillness. In measure 22, the upper voice presents a descending sighing gesture—a classic <i>Seufzer</i> motif. The expressive weight must fall upon the initial note of each pair, allowing the second note to resolve naturally in a gentle release of tension. By measure 23, the texture returns to the four-part disposition of a string quartet, setting into motion the movement’s second <i>crescendo–subito piano</i> sequence at measure 25.
         </p>
@@ -207,10 +285,17 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         Beginning in measure 28, the dark, murmuring left-hand writing anticipates the tragic third variation of Schubert’s Impromptu in B-flat major. What manifests here can only be termed <i>pathos</i>—not an individual sentimentality, but the tragic condition of the human soul in its universality. In this respect, late Beethoven, unlike the general trend of Romanticism, turns away from confessional subjectivity toward a more universalized conception of suffering—a fundamental distinction to which we shall return in the discussion of the finale.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 29–38" src="110_pics/mm29-38.png">
-<figcaption>mm. 29–38</figcaption>
-</figure>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 18–28" src="110_pics/mm18-28.png">
+        <figcaption>mm. 18–28</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         Throughout this passage, the right-hand figures are grouped in pairs, with the accent falling again upon the first note of each pair. The hands move in contrary motion, stretching the registral divide until the <i>sforzando</i> on the downbeat of measure 31 spans a distance of four full octaves. The unresolved augmented-sixth chord there is then violently severed, leaving the acoustic space charged with unreleased tension. Here, the role of silence becomes paramount. In light of our earlier discussion of performance ontology, a rest in Beethoven is never a passive pause, but an event that demands to be executed with deliberate intent.
         </p>
@@ -226,16 +311,24 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         The development section begins at measure 40. It opens with a four-measure crescendo that collapses into another <i>subito piano</i>, restating the primary theme in F minor—the relative minor of A-flat major.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 29–38" src="110_pics/mm29-38.png">
+        <figcaption>mm. 29–38</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         Measures 44 through 55 partition neatly into six two-measure units, each configured as a question-and-answer pair. Across each pair, the left-hand melody drops an octave in the second measure, imitating a dialogue between cello and double bass. The pianist should therefore conceive each measure as a single, sustained bow stroke, maintaining the characteristic legato of a bowed string instrument and avoiding any percussive attack at the onset of each phrase.
         </p>
 <p>
         This passage always brings to my mind the German word <i>dunkel</i>, which resists easy translation into English. More than mere visual darkness, <i>dunkel</i> evokes a veiled, foreboding gloom. Against this ominous undercurrent, the right hand must safeguard its <i>cantabile</i> lyricism. The resulting counterpoint creates a dramatic irony: tragedy is already assuming concrete shape in the bass, yet the innocent soul above it remains oblivious to the impending catastrophe.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 43–57" src="110_pics/mm43-57.png">
-<figcaption>mm. 43–57</figcaption>
-</figure>
+
 <p>
         The harmony throughout this passage shifts rapidly, but its larger trajectory is governed by a succession of local tonicizations. At the beginning, F minor is established in measure 44 and sustained through measure 46. In measure 47, an E-flat minor seventh is introduced, followed by an A-flat dominant seventh, forming a typical <i>ii</i>–<i>V</i>–<i>I</i> progression that leads to D-flat major in measure 48. At measure 49, another A-flat dominant seventh resolves deceptively to B-flat minor—the relative minor of D-flat major—in measure 50. Then the tonic-dominant exchange between the B-flat minor tonic and its dominant, F seventh, continues through measures 51 to 54. Finally, the E-flat dominant seventh at measure 55 prepares the return of the home key, A-flat major. At the conclusion of this process, a trill ascending chromatically from B-flat through B-natural to C leads into the recapitulation in the tonic.
         </p>
@@ -251,53 +344,94 @@ To make the matter worse, even when one does arrive at a profound understanding 
         </p>
 
         <p class="subsection-heading">Recapitulation and coda</p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 43–57" src="110_pics/mm43-57.png">
+        <figcaption>mm. 43–57</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         The catastrophe that seemed inevitable ultimately fails to arrive. Instead, the primary theme returns in tranquillity. The recapitulation, beginning at measure 56, differs from the exposition through the addition of the flowing arpeggios in the left hand. In measure 63, the theme re-emerges unexpectedly in D-flat major, setting the stage for one of the movement’s most luminous transformations.
         </p>
 <p>
         Across measures 66 through 69, we encounter one of Beethoven’s most astonishing modulations: D-flat major turns into D-flat minor—functioning enharmonically as C-sharp minor—before blossoming into E major, its relative major. To accentuate the unexpectedness of this modulation, the pianist may consider giving particular emphasis to the left-hand accompaniment. The initial bass note of each measure traces a stepwise chromatic descent from F down to D-sharp, providing a grounded anchor beneath the shifting harmonic surface.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 62–71" src="110_pics/mm62-71.png">
-<figcaption>mm. 62–71</figcaption>
-</figure>
+
 <p>
         Here, dynamic swells must be matched by subtle adjustments of tone color. Each harmonic region should refract a distinct shade of luminosity, like white light passing through a crystal prism. Judicious use of the left pedal can help bring out these fine gradations of timbre.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 62–71" src="110_pics/mm62-71.png">
+        <figcaption>mm. 62–71</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         When it comes to the art of modulation, the two composers I admire most are Beethoven and Schubert. Another of Beethoven’s most sublime modulations occurs at the conclusion of Variation 32 in his <i>Diabelli Variations</i>. The sudden, hushed pivot from the dense fugal web of E-flat major back to the pristine home key of C major for the closing Minuet always strikes me as deeply mysterious, anticipating a harmonic language far beyond the nineteenth century. Theoretical analysis can explain the mechanism underlying such modulations, yet it can never fully grasp their spiritual impact.
         </p>
-<div class="image-grid cols-2">
-<figure><img alt="Diabelli, the end of Var. 32 going into Var. 33" src="110_pics/diabelli.png"><figcaption><i>Diabelli Variations</i>: end of Var. 32 and opening of Var. 33</figcaption></figure>
-<figure><img alt="Second movement of D. 959, mm. 77–91" src="110_pics/schubert.png"><figcaption>Schubert, Piano Sonata in A major, D. 959, second movement, mm. 77–91</figcaption></figure>
-</div>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="Diabelli, the end of Var. 32 going into Var. 33" src="110_pics/diabelli.png">
+        <figcaption><i>Diabelli Variations</i>: end of Var. 32 and opening of Var. 33</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         In Schubert, modulations often arrive as sudden unveilings that fill the listener with awe. Few can encounter the <i>Andantino</i> from the Sonata in A major, D. 959, for the first time without experiencing a profound sense of existential disorientation as the music violently plunges from the sorrowful lyricism of F-sharp minor into the remote, icy abyss of C minor. Following this initial shock, the middle section refuses to settle upon stable ground; instead, it drifts through a succession of volatile, dreamlike tonal regions before reaching its catastrophic climax in C-sharp minor.
         </p>
 <p>
         Yet another remarkable example occurs in the second of the <i>Drei Klavierstücke</i>, D. 946, in which the key moves between E-flat major, A-flat minor, and B minor with a visionary freedom that defies convention. In both masterworks, modulation ceases to be a formal tool; it becomes an aperture into the unmapped recesses of interiority.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="Second movement of D. 959, mm. 77–91" src="110_pics/schubert.png">
+        <figcaption>Schubert, Piano Sonata in A major, D. 959, second movement, mm. 77–91</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         Another passage requiring finely differentiated tone color begins with the five successive chords in measure 100. As their dynamic level diminishes, their color should likewise grow progressively paler.
         </p>
 <p>
         The coda proper enters at measure 105 with cascading arpeggios marked <i>leggiermente</i>, emerging almost imperceptibly. These figures, which have recurred at key junctures throughout the first movement, serve a distinct expressive role: each time they appear, <b>they function as an entry point into a dream-state—a temporary suspension of waking consciousness.</b> They must therefore be rendered with heightened sensitivity to their oneiric character.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 97–109" src="110_pics/mm97-109.png">
-<figcaption>mm. 97–109</figcaption>
-</figure>
+
 <p>
         This device—using arpeggios to create temporary suspensions of reality—has deep roots in Beethoven’s works. In my earlier study<sup id="fnref:3b"><a href="#fn:3">3</a></sup> of the “Tempest” Sonata, Op. 31, No. 2, I interpreted the extraordinary arpeggiated recitatives set in <i>Largo</i> that suspend the musical pulse as emblems of the <i>Ideal</i>, placed in sharp dialectical opposition to the relentless motoric drive of <i>Reality</i> that surrounds them. Notice also that, in the <i>Diabelli</i> excerpt above, the arpeggio passage serves as a sudden break from the dense fugue leading to the final variation.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 97–109" src="110_pics/mm97-109.png">
+        <figcaption>mm. 97–109</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         In measures 109 through 111, and again in measures 112 through 113, Beethoven introduces two final <i>crescendo–subito piano</i> sequences. Before each <i>subito piano</i>, the performer may allow a subtle agogic delay so that the resonance of the preceding chord can fade naturally into the background before the quieter chord enters. From measure 111 to the end of the movement, the music returns one last time to the chorale-like texture of a string quartet. Here, the performance must capture the warm, <i>cantabile</i> fullness of a string ensemble.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 110–116" src="110_pics/mm110-116.png">
-<figcaption>mm. 110–116</figcaption>
-</figure>
+
 <p>
         Of paramount importance are the quarter-rests in measures 115 and 116, the movement’s final two bars: they must be articulated with absolute diligence, never smudged by an overindulgent sustain pedal. It is precisely in such uncompromising details that an interpretation discloses its true character—revealing whether it has genuinely grasped the spirit of the work or merely contented itself with a superficial conception of beauty.
         </p>
@@ -309,17 +443,21 @@ To make the matter worse, even when one does arrive at a profound understanding 
         </p>
 
         <h2>The Second Movement</h2>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 110–116" src="110_pics/mm110-116.png">
+        <figcaption>mm. 110–116</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         The second movement presents formidable difficulties, both technically and interpretively. Whereas the outer movements lean toward an expressive language of singing and quiet contemplation, the middle movement is markedly <i>scherzando</i>. Here, Beethoven explicitly quotes two folk tunes popular at the time: <i>Unsa Kätz häd Kaz’ln g’habt</i> (“Our cat has had kittens”) and <i>Ich bin lüderlich, du bist lüderlich</i> (“I am a slob, you are a slob”).
         </p>
-<figure class="essay-figure">
-<img alt="Unsa Kätz häd Kaz’ln g’habt" src="110_pics/katz.jpeg">
-</figure>
-<figure class="essay-figure">
-<img alt="The two folk tunes Beethoven quoted" src="110_pics/luderlich.jpeg">
-<figcaption>The two folk tunes Beethoven quoted</figcaption>
-</figure>
+
 <p>
         The texts of these songs are already comical; combined with Beethoven’s exaggerated contrasts of dynamic and articulation, they produce a brand of musical humor reminiscent of Haydn. Yet late Beethoven’s humor differs sharply from Haydn’s Classical wit. It is noticeably less elegant and courteous, but more grotesque, coarse, and unruly. We may identify this quality as another defining hallmark of his late style: <b>grotesque humor</b>. The same trait appears, for instance, throughout the late bagatelles, Opp. 119 and 126, as well as in the inner movements of the String Quartet in B-flat major, Op. 130.
         </p>
@@ -335,20 +473,7 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         This capacity of comedy to unmask reality receives its formal philosophical grounding in Kierkegaard’s theory of the comic. In the <i>Concluding Unscientific Postscript</i>, writing under the pseudonym Johannes Climacus, <b>Kierkegaard defines the comic fundamentally as the perception of an essential contradiction—the painful, unbridgeable gap between the absolute ideal and fragile human existence</b>. Crucially, humor marks the existential border between the <i>ethical</i> and the <i>religious</i>. For Kierkegaard, humor represents a higher form of consciousness: it apprehends the absurdities of earthly existence, yet transforms them into a “painless contradiction,” allowing the soul to inhabit the gulf between human finitude and the divine absolute without collapsing into despair.
         </p>
-<div class="image-grid cols-3">
-<figure>
-<img alt="Aristophanes’s Lysistrata" src="110_pics/lysistrata.jpeg">
-<figcaption>Aristophanes’s <i>Lysistrata</i></figcaption>
-</figure>
-<figure>
-<img alt="Kierkegaard" src="110_pics/kierkegaard.jpeg">
-<figcaption>Kierkegaard</figcaption>
-</figure>
-<figure>
-<img alt="Gogol" src="110_pics/gogol.jpeg">
-<figcaption>Gogol</figcaption>
-</figure>
-</div>
+
 <p>
         Kierkegaard’s contemporary, Nikolai Gogol, deployed a similar strategy under imperial censorship in the satirical play <i>The Government Inspector</i>. Here, a low-level clerk is mistaken by corrupt provincial officials for a feared imperial auditor, and through this impostor, Gogol delivers a devastating critique of bureaucracy. Indeed, under repressive regimes, preposterous farce may become the only viable instrument of social critique.
         </p>
@@ -370,10 +495,7 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         Shostakovich’s final symphony, the Fifteenth, offers a strikingly different response: a serene yet enigmatic equanimity before death, a tender backward glance at childhood innocence, and a deliberately understated retrospective on an arduous life. By weaving famous quotations from Rossini’s <i>William Tell</i> and Wagner’s “Fate” motif from the <i>Ring</i> into a web of musical irony, the work constructs a sequence of surreal, almost cartoonish jokes, as though death and farewell had themselves been reduced to objects of wry mockery. Rather than raging against the inevitable, Shostakovich meets the end with an eerie, ironic detachment, stripping mortality of its historical solemnity.
         </p>
-<figure class="essay-figure">
-<img alt="Shostakovich, second from the left" src="110_pics/shosty.webp">
-<figcaption>Shostakovich, second from the left</figcaption>
-</figure>
+
 <p>
         Equally humorous and profound, though far less frequently performed, is Prokofiev’s Ninth and final Piano Sonata in C major, Op. 103. Even as his health declined in his final years, Prokofiev retained his characteristic wit, confronting mortality with unpretentious clarity and gentle satire. The result is a deeply intimate artistic testament—one that greets the final curtain not with tragic posturing, but with a quiet, knowing smile.
         </p>
@@ -407,27 +529,52 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         Viewed through this dialectical lens, the folk-song quotations—<i>Unsa Kätz</i> and <i>Ich bin lüderlich</i>—provide the soul with its necessary landing place in objective actuality. Breaking free from the dreamlike weightlessness of the first movement, the music plunges into the noise, grit, and vulgarity of ordinary human life, submerging itself in all its unvarnished immediacy. It is as if the soul were suddenly thrust into the middle of a jostling street. Accordingly, the second movement demands a firmer, more grounded touch.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="Unsa Kätz häd Kaz’ln g’habt" src="110_pics/katz.jpeg">
+      </figure>
+      <figure class="essay-figure">
+        <img alt="The two folk tunes Beethoven quoted" src="110_pics/luderlich.jpeg">
+        <figcaption>The two folk tunes Beethoven quoted</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         Formally, the movement follows a concise ternary (ABA) form. The principal A section may be conceived as an orchestral <i>tutti</i>, with the left hand assuming the role of the low strings and the right hand evoking the pungent sonorities of the woodwinds. Within the opening eight measures, the first four pose a terse, hushed question in F minor, to which the next four offer an assertive answer in C major. The stark oppositions between these two statements—across harmony, dynamics, articulation, and expressive color—must be delivered without reservation. At measure 33, the marked <i>ritardando</i> should be a measured, disciplined slowing rather than a late-Romantic <i>rubato</i>, keeping the rhythmic contour taut even as the tempo yields.
         </p>
-<figure class="essay-figure">
-<img alt="Opening of section A" src="110_pics/2.1.png">
-<figcaption>Opening of section A</figcaption>
-</figure>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="Opening of section A" src="110_pics/2.1.png">
+        <figcaption>Opening of section A</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         The central B section is a Trio in D-flat major, and it similarly invites an orchestral conception. Here, the cascading right-hand figuration mimics a solo flute, while the syncopated quarter notes in the left hand emulate the dry, crisp sonority of <i>pizzicato</i> strings.
         </p>
-<figure class="essay-figure">
-<img alt="Opening of section B" src="110_pics/2.2.png">
-<figcaption>Opening of section B</figcaption>
-</figure>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="Opening of section B" src="110_pics/2.2.png">
+        <figcaption>Opening of section B</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         Beginning at measure 144, four successive <i>sforzando</i> chords give way to a quieter sequence that gradually fades. A Picardy third transforms F minor into an enigmatic F major, accompanied by a gentle widening of the tempo. I interpret this transitional passage as the gradual erasure of the external world—the street and its clamorous crowd fading slowly into the background. Alternatively, perhaps the objective world remains intact, while the soul gradually withdraws from it, no longer content with the sheer immediacy of external reality.
         </p>
-<figure class="essay-figure">
-<img alt="The successive chords of the coda" src="110_pics/2.3.png">
-<figcaption>The successive chords of the coda</figcaption>
-</figure>
+
 <p>
         Just as the arpeggios opening the first movement’s coda signaled an entry into a dream-state, the rumbling arpeggios in the left hand from measure 155 now carry the soul back into the recollection of the phenomenological observer. Yet the soul has been fundamentally altered. <b>Having confronted the jarring force of objective actuality, the soul recognizes that its prior independence was a mere illusion—that it is not yet genuinely <i>for-itself</i>. It therefore resolves to achieve true self-actualization at any cost.</b> What consciousness cannot yet foresee is that this path will not be smooth. It will proceed through radical doubt and negation—not abstract, but a rigorous <i>determinate negation</i>, in which each collapse of understanding yields the concrete, positive content from which a higher stage of consciousness may emerge. Accordingly, the second and third movements must be joined <i>attacca</i>, not as separate pieces, but as a single, uninterrupted metaphysical progression.
         </p>
@@ -512,10 +659,7 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         Indeed, Beethoven was among the first to grasp that subjectivity does not achieve its true realization through unrestrained self-expression. The individual becomes actual only by entering forms that resist, discipline, and negate its immediate impulses. Subjectivity realizes itself, paradoxically, through an act of self-negation. At the same time, the universal is no more self-sufficient than the individual. An objective order emptied of particular life remains merely abstract. Universality can become concrete only through the singular voices it constrains and gathers within itself. Each pole therefore depends upon what it negates: the individual requires the universal to become actual, while the universal requires the individual to become living and determinate. Neither side can dispense with the other, yet no final synthesis abolishes their conflict. Every affirmation bears within itself an act of negation.
         </p>
-<figure class="essay-figure">
-<img alt="Classical mediation versus late Beethoven’s refusal of false synthesis" src="110_pics/tragedy.png">
-<figcaption>Classical mediation versus late Beethoven’s refusal of false synthesis.</figcaption>
-</figure>
+
 <p>
         Herein lies the true tragic core of Beethoven’s late style. Its tragedy does not consist in superficial sorrow, nor can it be reduced to the personal misfortunes—deafness, isolation, illness—to which conventional commentary so frequently attributes it. It exceeds the circumstances of any individual life. <b>The tragedy arises instead from the recognition that neither a middle ground nor a final synthesis is possible between the individual and the universal, and that one must choose (with a leap of faith, so to speak) between the two.</b>
         </p>
@@ -524,30 +668,44 @@ To make the matter worse, even when one does arrive at a profound understanding 
         </p>
 
         <p class="subsection-heading">Religious symbolism</p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="The successive chords of the coda" src="110_pics/2.3.png">
+        <figcaption>The successive chords of the coda</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         Returning to Op. 110, we find that its finale mirrors the <i>Missa solemnis</i> not only in structural design but also in theological symbolism. The right-hand line in the first two measures evokes a recitative-like solo for mezzo-soprano or baritone—or, alternatively, an instrumental prologue introducing the vocal recitative at measure 4. The contour of this opening figure can be heard as the central emblem of Christian theology: the Cross. The use of intersecting ascending and descending lines as a musical-rhetorical figure for the Cross (<i>crux</i>) was already an established convention by the Baroque period. In the <i>Missa solemnis</i>, the principal theme of the <i>Credo</i> similarly consists of a four-note motif structured to mimic the symbol of the Cross. At <i>Credo</i> (“I believe”), the Cross is invoked as an explicit object of faith. This four-note motif recurs throughout the movement and ultimately forms the subject of the vigorous <i>Et vitam venturi saeculi</i> fugue near its conclusion, where the affirmation of belief is repeatedly echoed.
         </p>
-<figure class="essay-figure">
-<img alt="The Cross motif in Credo" src="110_pics/credo.png">
-<figcaption>The Cross motif in <i>Credo</i></figcaption>
-</figure>
+
 <p>
         The second subject of that same fugue unfolds in continuously rising and falling contours. At the contrapuntal climax, these opposing lines intersect in a dense, dazzling polyphonic web—a figure Charles Rosen interprets in <i>The Classical Style</i><sup id="fnref:5"><a href="#fn:5">5</a></sup> as an image of Jacob’s ladder, bridging the earthly and the divine. The two fugues of Op. 110 follow a comparable symbolic design. The subject of the second fugue is the inversion of the first, while the subject of the first is derived from the primary theme of the sonata’s opening movement. As these subjects intersect, invert, and rise, their lines trace the dual symbolism of the Cross and Jacob’s ladder, transforming strict contrapuntal logic into a visual-rhetorical allegory of spiritual ascent.
         </p>
 
         <p class="subsection-heading">The opening recitative</p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="The Cross motif in Credo" src="110_pics/credo.png">
+        <figcaption>The Cross motif in <i>Credo</i></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         The opening measures of the movement also bear a striking affective resemblance to the <i>Agnus Dei</i> from the <i>Missa solemnis</i>. Both are cast in <i>Adagio</i>, and in each, a solemn melody—voiced in the right hand of the sonata and by the solo bassoon in the Mass—unfolds over a dark, pulsating string accompaniment. The recitative that follows at measure 4 invites comparison with the dramatic entry of the bass soloist in the <i>Agnus Dei</i>. Yet, unlike the instrumental prelude whose melodic contour it echoes, this vocal recitative possesses a declarative rhetoric. The sweeping arpeggio in measure 4, as before, signals the re-entry into a dream-state. Here, it functions as an existential threshold: the material world recedes, allowing the soul to step into an interior space of memory, prayer, and transfiguration.
         </p>
 <p>
         The <i>Recitativo</i>—spanning from measure 4 through the first beat of measure 7—presents the performer with a plethora of interpretive and technical challenges. Within the span of merely three and a half measures, Beethoven provides no fewer than nineteen expressive markings. Such painstaking specificity reveals a remarkably precise conception of how this passage should sound. The interpreter must therefore scrutinize every notated inflection with the utmost rigor, including Beethoven’s explicit pedaling instructions. Notably, the brief crescendo at the conclusion of measure 4 leads directly into a hushed B dominant seventh chord at the onset of measure 5, executing another signature <i>crescendo–subito piano</i> rupture.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 1–7" src="110_pics/3.1-7.png">
-<figcaption>mm. 1–7</figcaption>
-</figure>
+
 <p>
         The harmonic trajectory across these measures is both analytically ingenious and emotionally disorienting. The movement opens in the shadowed realm of B-flat minor, before turning briefly through C-flat major at measure 2 and A-flat minor at measure 3. Then, we are immediately driven back to its dominant, E-flat major, at the onset of the <i>Recitativo</i>. Yet, the <i>Recitativo</i> does not stay properly within E-flat major; rather, it occupies the harmonic space of an extraordinarily prolonged E-flat dominant seventh chord. Near the end of the measure, it resolves momentarily to A-flat minor and then to F-flat major—its dominant C-flat seventh at the end of measure 4 is enharmonically respelled as B seventh, and the notation abruptly passes from flats into the four-sharp E major—the enharmonic equivalent of F-flat major. Then, a sequence of diminished-seventh sonorities dissolves this remote tonal region and restores the flat-side notation, eventually returning to the E-flat dominant that prepares the entrance of the <i>Arioso dolente</i> in A-flat minor. Although every transition can be explained through local tonic-dominant relations, its effect on the listener remains little short of miraculous.
         </p>
@@ -572,17 +730,21 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         Beethoven explicitly titles the passage <i>Arioso dolente</i>: a sorrowful aria. Even here, excessive lingering or <i>rubato</i> will quickly degrade the aria into a Romantic indulgence. The suffering it articulates is not the private diary entry of an individual, but the collective lament of human consciousness confronting its own failure. Beethoven subdues the ego in favor of a universal grief, and the pianist must do the same, resisting the temptation to magnify personal feeling and allowing the music to retain a noble, inward restraint.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 1–7" src="110_pics/3.1-7.png">
+        <figcaption>mm. 1–7</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         I find Schnabel’s pedaling markings helpful. The guiding principle is to sustain the rich, singing quality of the cantilena without allowing the pulsating left-hand sixteenth-note accompaniment to lose rhythmic definition or become muddy. The right-hand melody directly evokes the alto aria <i>Es ist vollbracht</i> from Bach’s <i>St. John Passion</i>, BWV 245. This is not the first time Beethoven borrowed this iconic theme—it appears earlier in the development of the first movement of the Cello Sonata in A major, Op. 69. Yet while Op. 69 presents the theme with flowing lyricism, Op. 110 casts it in the dark, weeping shadow of A-flat minor.
         </p>
-<figure class="essay-figure">
-<img alt="The alto melody from “Es ist vollbracht,” BWV 245" src="110_pics/vollbracht.png">
-<figcaption>The alto melody from <i>Es ist vollbracht</i>, BWV 245</figcaption>
-</figure>
-<figure class="essay-figure">
-<img alt="First movement of Op. 69, mm. 107–110" src="110_pics/cello.png">
-<figcaption>First movement of Op. 69, mm. 107–110</figcaption>
-</figure>
+
 <p>
         Like the recitative, the <i>Arioso</i> is filled with expressive markings, including long crescendo and diminuendo hairpins. These swelling dynamic arcs and their immediate retreats must be executed with absolute control. Should the performer choose to introduce a subtle inflection of tempo, the peak of the crescendo in measure 15 offers a natural point of breath. There, as the melodic line soars upward, I have often imagined an angel ascending into the sky (in the sense of Rilke’s <i>Duino Elegies</i>).
         </p>
@@ -615,24 +777,43 @@ To make the matter worse, even when one does arrive at a profound understanding 
         </p>
 
         <p class="subsection-heading">The second aria and fugue</p>
+    </div>
 
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="The alto melody from “Es ist vollbracht,” BWV 245" src="110_pics/vollbracht.png">
+        <figcaption>The alto melody from <i>Es ist vollbracht</i>, BWV 245</figcaption>
+      </figure>
+      <figure class="essay-figure">
+        <img alt="First movement of Op. 69, mm. 107–110" src="110_pics/cello.png">
+        <figcaption>First movement of Op. 69, mm. 107–110</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         The sudden transition from E-flat major into G minor in measure 116 signifies the shattering of hope. Beethoven explicitly designates the second aria with the poignant directive <i>Perdendo le forze, dolente</i>: losing strength, sorrowful. It cuts deeper than its first iteration in A-flat minor. Here, the music has lost even the fragile forward momentum it once possessed; the melodic line fractures into broken, stepwise fragments that mimic sobs. To convey this physical exhaustion, the sixteenth-note rests interrupting the melody must be observed with scrupulous clarity. They represent literal gasps for breath and must never be obscured by a lingering sustain pedal.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 116–118" src="110_pics/mm116-118.png">
-<figcaption>mm. 116–118</figcaption>
-</figure>
+
 <p>
         The repeated notes in measures 125 and 126 remind me of the distinctive articulation in the violin just before the main fugue of the <i>Große Fuge</i>, Op. 133. Note that Beethoven specifies an alternating 4–3 fingering for these figures. The second aria then reaches its conclusion through ten successive G-major triads that gradually swell in intensity. Having passed through the excruciating G minor, the music slowly regains warmth. Each of these chords should be struck with a slow, firmly grounded attack, as though the heavy gears of fate were turning. They must not sound harsh or forced. Beethoven explicitly instructs the <i>una corda</i> pedal to be held throughout this sequence, so that the sound retains a mystical, veiled quality.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 116–118" src="110_pics/mm116-118.png">
+        <figcaption>mm. 116–118</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         As the second fugue enters in G major with the inverted subject, Schnabel interprets Beethoven’s marking <i>Nach und nach wieder auflebend</i> (gradually returning to life) as an instruction to accelerate. Unlike in the first fugue, where <i>accelerando</i> is a matter of debate, here it makes natural sense as part of that awakening, so long as it is coordinated with changes in dynamics and tone color.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 137–154" src="110_pics/3.137-154.png">
-<figcaption>mm. 137–154</figcaption>
-</figure>
+
 <p>
         This forward momentum intensifies at measure 152, where the original fugue subject returns in augmentation against diminuted entries below. Overlapping statements soon gather into a dense, dazzling <i>stretto</i>, and the sonority expands as though countless celestial voices were joining in a hymn of resurrection.
         </p>
@@ -670,20 +851,25 @@ To make the matter worse, even when one does arrive at a profound understanding 
 <p>
         <b>The second fugue simultaneously negates, preserves, and sublimates the first, gathering both its inverted and original subjects into a higher totality.</b> It is at this point that rational self-consciousness achieves absolute certainty of its <i>being-for-itself</i> and begins its ultimate transfiguration into Spirit amid the radiant, endless restatements of the fugue subject—now in sixteenth notes—starting from measure 168. Here the performer should first broaden the tempo, following Beethoven’s marking <i>Etwas langsamer</i>, before accelerating into the coda.
         </p>
+    </div>
+
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 137–154" src="110_pics/3.137-154.png">
+        <figcaption>mm. 137–154</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
 <p>
         At measure 174, the rapid sixteenth-note figurations must not be reduced to mere harmonic filler. Their melodic contour should be brought into relief so that the passage sounds genuinely contrapuntal rather than a melody with accompaniment. Many performers try to project a symphonic sound onto the coda, assigning specific chords or returns of the fugue subject to orchestral instruments. But I prefer to hear this passage as idiomatically pianistic. To orchestrate it too literally risks diluting its gravity in pursuit of sonic spectacle.
         </p>
-<figure class="essay-figure">
-<img alt="mm. 173–178" src="110_pics/mm173-178.png">
-<figcaption>mm. 173–178</figcaption>
-</figure>
+
 <p>
         A principal performance challenge near the end of the sonata is how to continue expanding the sound after the instrument appears to have reached its dynamic ceiling. Put more bluntly: how does one strike the keys to release the maximum possible sound without producing a harsh, percussive tone? Pianists grappling with this technical hurdle may profit immensely from studying videos of virtuosos like Horowitz, Cziffra, and Ervin Nyiregyházi. Pay close attention to their posture, their remarkably supple wrists, and the fluid transfer of weight from the torso through the arm into the keybed. It also helps to imagine that the sound is not merely becoming louder—“loudness” is one-dimensional. The sonority should instead expand like a rising tide, gathering irresistible momentum and resonance as it surges toward the final, triumphant cadence.
         </p>
-<figure class="essay-figure">
-<img alt="The dialectical arc of Op. 110 from being-in-itself to Spirit" src="110_pics/dialectic.png">
-<figcaption>The dialectical arc of Op. 110 from <i>being-in-itself</i> to <i>Spirit</i>.</figcaption>
-</figure>
+
 <p>
         With this transcendent return to A-flat major, individual self-consciousness at last completes its transformation into Spirit. It is no longer an isolated “I” seeking its desires in an alien world, but the living, unified whole of human consciousness—the dialectical synthesis of individual agency and universal substance realized in sound.
         </p>
@@ -740,12 +926,19 @@ To make the matter worse, even when one does arrive at a profound understanding 
     </li>
   </ol>
 </footer>
-  </main>
+    </div>
 
-  <hr>
-  <p><a href="writings.html">Back to writings</a></p>
-
-  <script src="reader-controls.js" defer></script>
-  <script src="bg-experiment.js" defer></script>
+    <div class="col2">
+      <figure class="essay-figure">
+        <img alt="mm. 173–178" src="110_pics/mm173-178.png">
+        <figcaption>mm. 173–178</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col1">
+      <p><a href="writings.html">Back to writings</a></p>
+    </div>
+  </div>
 </body>
 </html>
